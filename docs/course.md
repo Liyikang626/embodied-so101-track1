@@ -1,6 +1,6 @@
 # 课程要求与得分依据
 
-来源为 2026 秋《具身人工智能》的 Project Announcement（附件第 1–4、6 节）、Project (Track 1) Real-World Details（附件及 11/25 数据更新）、作业 Project Midterm Report。作业页显示本账号未提交，补交截止字段为空；组内提交记录由提交人核对。[课程公告](https://learn.tsinghua.edu.cn/f/wlxt/kcgg/wlkc_ggb/student/beforePageListXs?wlkcid=2026-2027-1152227653&sfgk=0) · [课程演示数据](https://cloud.tsinghua.edu.cn/d/9f0b20575828433dacf2/)
+来源为 2026 秋《具身人工智能》的 Project Announcement（附件第 1–4、6 节）、Project (Track 1) Real-World Details（附件及 11/25 数据更新）、作业 Project Midterm Report。中期报告由组员通过网络学堂的 Project Midterm Report 作业提交。[课程公告](https://learn.tsinghua.edu.cn/f/wlxt/kcgg/wlkc_ggb/student/beforePageListXs?wlkcid=2026-2027-1152227653&sfgk=0) · [课程演示数据](https://cloud.tsinghua.edu.cn/d/9f0b20575828433dacf2/)
 
 ## 里程碑
 
@@ -12,7 +12,7 @@
 | 12/30 | 10 | 课堂展示动机、相关工作、装置与方法、实验图表、机器人或仿真视频、优缺点及改进、团队贡献 |
 | 2027/01/06 | 20 | 报告写完整流程、训练/实现/评测、结果图表、失败案例、局限及经验。源码、报告、权重、配置、必要资产和运行说明打一个 ZIP。公告明确期末报告不接受迟交 |
 
-总分 35 加可选奖励。中期的四项内容未公布逐项分数。报告采用英文单页，小组提交前用实名重建。[推荐排版模板](https://www.overleaf.com/latex/templates/formatting-instructions-for-neurips-2026/bjdwqfdkyftc)
+总分 35 加可选奖励。中期的四项内容未公布逐项分数。本组的一页英文报告按约定使用 A/B/C/D 标识成员。[推荐排版模板](https://www.overleaf.com/latex/templates/formatting-instructions-for-neurips-2026/bjdwqfdkyftc)
 
 ## Track 1 技术评分参考（20 + 2 bonus）
 
