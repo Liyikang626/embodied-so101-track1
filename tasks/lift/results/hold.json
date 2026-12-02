@@ -1,0 +1,108 @@
+{
+  "task": "lift",
+  "policy": "hold",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1001,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1002,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1003,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1004,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1005,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1006,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1007,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1008,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1009,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1010,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1011,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1012,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1013,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1014,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1015,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1016,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1017,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1018,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1019,
+      "steps": 300,
+      "success": false
+    }
+  ],
+  "successes": 0,
+  "n": 20
+}

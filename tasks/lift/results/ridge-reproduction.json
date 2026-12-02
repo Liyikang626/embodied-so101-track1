@@ -1,0 +1,115 @@
+{
+  "task": "lift",
+  "policy": "ridge",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1001,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1002,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1003,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1004,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1005,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1006,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1007,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1008,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1009,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1010,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1011,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1012,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1013,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1014,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1015,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1016,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1017,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1018,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1019,
+      "steps": 300,
+      "success": false
+    }
+  ],
+  "successes": 0,
+  "n": 20,
+  "policy_inference": {
+    "calls": 6000,
+    "median_ms": 2.433400019071996,
+    "p95_ms": 3.601855179294944
+  },
+  "interface": "rgb_prompt_proprio",
+  "joint_profile": "course-follower-sim-2048"
+}

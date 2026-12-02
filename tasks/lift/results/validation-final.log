@@ -1,0 +1,261 @@
+Final code commit 859171354785e7d268b50add2fb74bdb85795e77
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\tools\uv.exe run --locked python -m project.check --vision
+<repo>\.venv\Lib\site-packages\gymnasium\utils\env_checker.py:394: UserWarning: WARN: For Box action spaces, we recommend using a symmetric and normalized space (range=[-1, 1] or [0, 1]). See https://stable-baselines3.readthedocs.io/en/master/guide/rl_tips.html for more information.
+  logger.warn(
+<repo>\.venv\Lib\site-packages\gymnasium\utils\env_checker.py:372: UserWarning: WARN: A Box observation space minimum value is -infinity. This is probably too low.
+  logger.warn(
+<repo>\.venv\Lib\site-packages\gymnasium\utils\env_checker.py:376: UserWarning: WARN: A Box observation space maximum value is infinity. This is probably too high.
+  logger.warn(
+lift: RGB front, wrist, bounded action OK
+lift: deterministic reset, 50 steps, checkpoint output (1, 6)
+stack: RGB front, wrist, bounded action OK
+stack: deterministic reset, 50 steps, checkpoint output (1, 6)
+sort: RGB front, left_wrist, right_wrist, bounded action OK
+sort: deterministic reset, 50 steps, checkpoint output (1, 12)
+OK
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m unittest discover -s tests
+....
+----------------------------------------------------------------------
+Ran 4 tests in 1.638s
+
+OK
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m unittest tasks.lift.test_expert
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 4.688s
+
+OK
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m tasks.lift.record --seed 0 --episodes 20 --out C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\expert-development.json --frames
+seed=0 success=True steps=242 failure=None
+seed=1 success=True steps=240 failure=None
+seed=2 success=True steps=242 failure=None
+seed=3 success=True steps=242 failure=None
+seed=4 success=True steps=241 failure=None
+seed=5 success=True steps=240 failure=None
+seed=6 success=True steps=242 failure=None
+seed=7 success=True steps=240 failure=None
+seed=8 success=True steps=240 failure=None
+seed=9 success=True steps=241 failure=None
+seed=10 success=True steps=241 failure=None
+seed=11 success=True steps=241 failure=None
+seed=12 success=True steps=240 failure=None
+seed=13 success=True steps=240 failure=None
+seed=14 success=True steps=241 failure=None
+seed=15 success=True steps=241 failure=None
+seed=16 success=True steps=241 failure=None
+seed=17 success=True steps=242 failure=None
+seed=18 success=True steps=241 failure=None
+seed=19 success=True steps=240 failure=None
+20/20 successes; saved <repo>\tasks\lift\results\expert-development.json
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m tasks.lift.record --seed 1000 --episodes 20 --out C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\expert-evaluation.json --frames
+seed=1000 success=True steps=241 failure=None
+seed=1001 success=True steps=242 failure=None
+seed=1002 success=True steps=242 failure=None
+seed=1003 success=True steps=242 failure=None
+seed=1004 success=True steps=242 failure=None
+seed=1005 success=True steps=240 failure=None
+seed=1006 success=True steps=241 failure=None
+seed=1007 success=True steps=240 failure=None
+seed=1008 success=True steps=240 failure=None
+seed=1009 success=True steps=241 failure=None
+seed=1010 success=True steps=241 failure=None
+seed=1011 success=True steps=241 failure=None
+seed=1012 success=True steps=241 failure=None
+seed=1013 success=True steps=242 failure=None
+seed=1014 success=True steps=241 failure=None
+seed=1015 success=True steps=241 failure=None
+seed=1016 success=True steps=241 failure=None
+seed=1017 success=True steps=240 failure=None
+seed=1018 success=True steps=241 failure=None
+seed=1019 success=True steps=241 failure=None
+20/20 successes; saved <repo>\tasks\lift\results\expert-evaluation.json
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m tasks.lift.record --seed 2000 --episodes 20 --out C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\expert-final.json --frames
+seed=2000 success=True steps=241 failure=None
+seed=2001 success=True steps=242 failure=None
+seed=2002 success=True steps=240 failure=None
+seed=2003 success=True steps=240 failure=None
+seed=2004 success=True steps=242 failure=None
+seed=2005 success=True steps=241 failure=None
+seed=2006 success=True steps=241 failure=None
+seed=2007 success=True steps=241 failure=None
+seed=2008 success=True steps=241 failure=None
+seed=2009 success=True steps=241 failure=None
+seed=2010 success=True steps=241 failure=None
+seed=2011 success=True steps=242 failure=None
+seed=2012 success=True steps=242 failure=None
+seed=2013 success=True steps=242 failure=None
+seed=2014 success=True steps=241 failure=None
+seed=2015 success=True steps=242 failure=None
+seed=2016 success=True steps=241 failure=None
+seed=2017 success=True steps=241 failure=None
+seed=2018 success=True steps=242 failure=None
+seed=2019 success=True steps=241 failure=None
+20/20 successes; saved <repo>\tasks\lift\results\expert-final.json
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m project.evaluate --task lift --policy tasks.lift.expert:act --seed 1000 --episodes 20 --out C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\evaluator-expert.json
+{
+  "task": "lift",
+  "policy": "tasks.lift.expert:act",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1001,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1002,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1003,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1004,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1005,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1006,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1007,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1008,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1009,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1010,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1011,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1012,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1013,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1014,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1015,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1016,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1017,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1018,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1019,
+      "steps": 241,
+      "success": true
+    }
+  ],
+  "successes": 20,
+  "n": 20
+}
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m tasks.lift.record --replay C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\expert-evaluation-seed1000.npz
+{
+  "replay": "C:\\Users\\33594\\Documents\\Codex\\2026-12-02\\new-chat\\work\\embodied-so101-track1-main\\tasks\\lift\\results\\expert-evaluation-seed1000.npz",
+  "seed": 1000,
+  "steps": 241,
+  "success": true,
+  "max_absolute_error": 0.0,
+  "atol": 1e-07
+}
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m tasks.lift.record --replay C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\expert-final-seed2000.npz
+{
+  "replay": "C:\\Users\\33594\\Documents\\Codex\\2026-12-02\\new-chat\\work\\embodied-so101-track1-main\\tasks\\lift\\results\\expert-final-seed2000.npz",
+  "seed": 2000,
+  "steps": 241,
+  "success": true,
+  "max_absolute_error": 0.0,
+  "atol": 1e-07
+}
+
+exit=0
+
+$ C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\.venv\Scripts\python.exe -m tasks.lift.contact_audit --trajectory C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\expert-evaluation-seed1000.npz --step 241 --out C:\Users\33594\Documents\Codex\2026-12-02\new-chat\work\embodied-so101-track1-main\tasks\lift\results\contacts-success.json
+{
+  "out": "C:\\Users\\33594\\Documents\\Codex\\2026-12-02\\new-chat\\work\\embodied-so101-track1-main\\tasks\\lift\\results\\contacts-success.json",
+  "seed": 1000,
+  "step": 241,
+  "jaw_contacts": 4,
+  "summed_jaw_force_on_red_world_N": [
+    0.00673001202938428,
+    -0.011983278038378009,
+    0.11930710677413103
+  ]
+}
+
+exit=0

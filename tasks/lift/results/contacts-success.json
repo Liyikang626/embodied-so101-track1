@@ -1,0 +1,311 @@
+{
+  "trajectory": {
+    "path": "C:\\Users\\33594\\Documents\\Codex\\2026-12-02\\new-chat\\work\\embodied-so101-track1-main\\tasks\\lift\\results\\expert-evaluation-seed1000.npz",
+    "sha256": "c4c2160c4b6707b8f6364e17018e3ffc12495cc19fb57a51162bfd28326794ee"
+  },
+  "seed": 1000,
+  "step": 241,
+  "selection": "requested_step",
+  "simulation_time_s": 4.819999999999691,
+  "provenance": {
+    "created_utc": "2026-12-02T03:13:16.696257+00:00",
+    "system": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "packages": {
+      "mujoco": "3.17.0",
+      "numpy": "2.5.5",
+      "gymnasium": "1.4.0"
+    },
+    "source_sha256": {
+      "tasks/lift/contact_audit.py": "994346d393b458a945ba802053d461ca28493926e22d86a0638471057b67a009",
+      "project/env.py": "751ccf8f16942fc0997655d3450085a63b000719c4de90ce4a0a5af3702ba14a",
+      "project/scene.py": "cb2f40dee34b025a653105ace86f2381767d0cc7345e9e647dc369b4da14b640",
+      "project/cameras.py": "e88238c24b2b9434998203b3dc14bf943c2aa72749e7c90cf9455fcd18f6d7f4",
+      "project/joints.py": "d2372eedf40ebb9f9b147c0d89853905f692a97d85bea31c5b98df138df8aafb",
+      "assets/so101.zip": "91fd562538b6dde83dc5b6df74088e9683ce09d9055ec9f65bd5aa6dc27a1699",
+      "uv.lock": "7c44e96d75094758a9afe9ead7037acea6b7623ef5c224c50e7b586dd8a45ef4"
+    }
+  },
+  "replay_max_absolute_error": {
+    "qpos": 0.0,
+    "qvel": 0.0,
+    "time": 0.0
+  },
+  "red_center_world_m": [
+    0.47200976006287715,
+    0.30384805039636803,
+    0.07614148436697457
+  ],
+  "red_bottom_m": 0.053833955659763774,
+  "bilateral_contact": true,
+  "satisfies_shared_criterion": true,
+  "force_convention": "F_on_red_world = sign * contact.frame.T @ contact_wrench[:3]; sign = +1 when red is geom2, -1 when red is geom1. Positive world z points upward. Only red-jaw contacts are summed; table contact and gravity are excluded.",
+  "jaw_forces_on_red_world_N": {
+    "right_gripper_link": [
+      1.848247700486954,
+      -0.4171773849471278,
+      -0.33355661675328374
+    ],
+    "right_moving_jaw_so101_v1_link": [
+      -1.8415176884575697,
+      0.4051941069087498,
+      0.4528637235274148
+    ]
+  },
+  "summed_jaw_force_on_red_world_N": [
+    0.00673001202938428,
+    -0.011983278038378009,
+    0.11930710677413103
+  ],
+  "summed_jaw_force_on_red_z_N": 0.11930710677413103,
+  "contacts": [
+    {
+      "contact_index": 0,
+      "jaw_body": "right_gripper_link",
+      "geom_ids_1_2": [
+        24,
+        22
+      ],
+      "body_names_1_2": [
+        "red",
+        "right_gripper_link"
+      ],
+      "point_world_m": [
+        0.46403215090245287,
+        0.3124574735108592,
+        0.09728625888087361
+      ],
+      "point_gripper_local_m": [
+        0.00036592125053251136,
+        0.003115972284509279,
+        -0.08137828901807938
+      ],
+      "distance_m": -0.0011179711923504608,
+      "counted_by_bench_contact": true,
+      "friction_coefficients": [
+        1.0,
+        1.0,
+        0.005,
+        0.0001,
+        0.0001
+      ],
+      "contact_frame_world_rows": [
+        [
+          -0.8839268875232006,
+          0.12088086008587094,
+          0.45173119792465893
+        ],
+        [
+          0.1076391579343421,
+          0.9926670225533334,
+          -0.055009035751280584
+        ],
+        [
+          -0.455068202792431,
+          0.0,
+          -0.890456585582513
+        ]
+      ],
+      "wrench_on_geom2_contact_frame_N_Nm": [
+        0.8465859850915736,
+        0.09853118466597705,
+        0.2723103495177436,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "red_geom_sign": -1,
+      "force_on_red_world_N": [
+        0.8616340824318566,
+        -0.20014469972554183,
+        -0.13452865168138653
+      ]
+    },
+    {
+      "contact_index": 1,
+      "jaw_body": "right_gripper_link",
+      "geom_ids_1_2": [
+        24,
+        22
+      ],
+      "body_names_1_2": [
+        "red",
+        "right_gripper_link"
+      ],
+      "point_world_m": [
+        0.46196423308212015,
+        0.30674680974773294,
+        0.09493085916541441
+      ],
+      "point_gripper_local_m": [
+        8.847039349111317e-05,
+        -0.003373381613686128,
+        -0.0818754605705852
+      ],
+      "distance_m": -0.0012651125527042783,
+      "counted_by_bench_contact": true,
+      "friction_coefficients": [
+        1.0,
+        1.0,
+        0.005,
+        0.0001,
+        0.0001
+      ],
+      "contact_frame_world_rows": [
+        [
+          -0.8839268875232,
+          0.12088086008586557,
+          0.4517311979246614
+        ],
+        [
+          0.10763915793433718,
+          0.9926670225533339,
+          -0.055009035751278405
+        ],
+        [
+          -0.4550682027924331,
+          -6.938893903907228e-18,
+          -0.8904565855825116
+        ]
+      ],
+      "wrench_on_geom2_contact_frame_N_Nm": [
+        0.9882365433342113,
+        0.09829459393552212,
+        0.2717507238055161,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "red_geom_sign": -1,
+      "force_on_red_world_N": [
+        0.9866136180550973,
+        -0.21703268522158597,
+        -0.19902796507189724
+      ]
+    },
+    {
+      "contact_index": 2,
+      "jaw_body": "right_moving_jaw_so101_v1_link",
+      "geom_ids_1_2": [
+        24,
+        23
+      ],
+      "body_names_1_2": [
+        "red",
+        "right_moving_jaw_so101_v1_link"
+      ],
+      "point_world_m": [
+        0.488195316739387,
+        0.29663070279603543,
+        0.0873954042160181
+      ],
+      "point_gripper_local_m": [
+        0.0286856599025921,
+        -0.007615926312406113,
+        -0.0852503705911669
+      ],
+      "distance_m": -0.0009439599402412442,
+      "counted_by_bench_contact": true,
+      "friction_coefficients": [
+        1.0,
+        1.0,
+        0.005,
+        0.0001,
+        0.0001
+      ],
+      "contact_frame_world_rows": [
+        [
+          0.9276244523215347,
+          -0.333702006189377,
+          0.16779703966506068
+        ],
+        [
+          0.32837293200898876,
+          0.9426786149399938,
+          0.05939904425691628
+        ],
+        [
+          -0.17800026117675516,
+          0.0,
+          0.9840304400886221
+        ]
+      ],
+      "wrench_on_geom2_contact_frame_N_Nm": [
+        0.628998243841189,
+        0.09748966609391378,
+        -0.3496693810019442,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "red_geom_sign": -1,
+      "force_on_red_world_N": [
+        -0.6777283600940862,
+        0.11799655245502658,
+        0.23275047861088138
+      ]
+    },
+    {
+      "contact_index": 3,
+      "jaw_body": "right_moving_jaw_so101_v1_link",
+      "geom_ids_1_2": [
+        24,
+        23
+      ],
+      "body_names_1_2": [
+        "red",
+        "right_moving_jaw_so101_v1_link"
+      ],
+      "point_world_m": [
+        0.49171797611113327,
+        0.30725079872574956,
+        0.09159075880485795
+      ],
+      "point_gripper_local_m": [
+        0.02891113945431811,
+        0.004308671493073332,
+        -0.0845089578308974
+      ],
+      "distance_m": -0.0017994114064701625,
+      "counted_by_bench_contact": true,
+      "friction_coefficients": [
+        1.0,
+        1.0,
+        0.005,
+        0.0001,
+        0.0001
+      ],
+      "contact_frame_world_rows": [
+        [
+          0.927624452321523,
+          -0.3337020061894052,
+          0.16779703966506873
+        ],
+        [
+          0.3283729320090158,
+          0.9426786149399837,
+          0.059399044256924764
+        ],
+        [
+          -0.17800026117676557,
+          0.0,
+          0.98403044008862
+        ]
+      ],
+      "wrench_on_geom2_contact_frame_N_Nm": [
+        1.138463487546641,
+        0.09834740477260143,
+        -0.4237529376679832,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "red_geom_sign": -1,
+      "force_on_red_world_N": [
+        -1.1637893283634835,
+        0.2871975544537232,
+        0.22011324491653342
+      ]
+    }
+  ]
+}

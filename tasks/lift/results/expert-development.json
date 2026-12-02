@@ -1,0 +1,1477 @@
+{
+  "task": "lift",
+  "policy": "tasks.lift.expert:act",
+  "interface": "privileged_expert",
+  "data_source": "shared MuJoCo bench; no demonstration training data",
+  "provenance": {
+    "created_utc": "2026-12-02T03:12:51.780785+00:00",
+    "author": "B (Codex assisted)",
+    "reviewer": "pending independent team review",
+    "git_head": "859171354785e7d268b50add2fb74bdb85795e77",
+    "code_commit": "859171354785e7d268b50add2fb74bdb85795e77",
+    "code_worktree_dirty": false,
+    "system": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "packages": {
+      "mujoco": "3.17.0",
+      "numpy": "2.5.5",
+      "gymnasium": "1.4.0"
+    },
+    "source_sha256": {
+      "tasks/lift/expert.py": "88541f5e9850d8bd8b4c66ae4751f5c6a7ff4c8523689a1acd0b968657875edb",
+      "tasks/lift/grasp.py": "03cb89bf94cf9debedfd42a553f9e5a5aa1b483ae403baec30cb442055f2b0db",
+      "tasks/lift/record.py": "c181087a08fcb391d408af9403f6ece3cc4e675a404c608c26489876dc1ab58b",
+      "tasks/lift/test_expert.py": "2b21fa16c644e9991f0b59a96bf2ee28d03cf7efda32a0ed619a49626b78a1d5",
+      "tasks/lift/contact_audit.py": "994346d393b458a945ba802053d461ca28493926e22d86a0638471057b67a009",
+      "tasks/lift/search.py": "868a022b7057cea44ccb8f720f74bd5acef5d7f05f6488b8214b64d763ef8148",
+      "project/env.py": "751ccf8f16942fc0997655d3450085a63b000719c4de90ce4a0a5af3702ba14a",
+      "project/scene.py": "cb2f40dee34b025a653105ace86f2381767d0cc7345e9e647dc369b4da14b640",
+      "project/cameras.py": "e88238c24b2b9434998203b3dc14bf943c2aa72749e7c90cf9455fcd18f6d7f4",
+      "project/joints.py": "d2372eedf40ebb9f9b147c0d89853905f692a97d85bea31c5b98df138df8aafb",
+      "assets/so101.zip": "91fd562538b6dde83dc5b6df74088e9683ce09d9055ec9f65bd5aa6dc27a1699",
+      "uv.lock": "7c44e96d75094758a9afe9ead7037acea6b7623ef5c224c50e7b586dd8a45ef4"
+    }
+  },
+  "config": {
+    "control_dt_s": 0.02,
+    "max_steps": 300,
+    "grasp_point_local_m": [
+      0.017099999999999997,
+      -0.000218121,
+      -0.093
+    ],
+    "closed_gripper_rad": 0.2,
+    "pregrasp_height_m": 0.075,
+    "algorithm": "ik_relative_two_pose",
+    "vertical_ablation_lift_height_m": 0.08,
+    "vertical_ablation_phase_end_steps": [
+      70,
+      140,
+      190,
+      280
+    ],
+    "tail_start_step": 170,
+    "tail_durations_steps": [
+      37,
+      70
+    ],
+    "tail_arm_offsets_rad": [
+      [
+        -0.04708571715251636,
+        0.485355485396783,
+        0.04469368093875534,
+        -0.1943474093268043,
+        0.41214856929298815
+      ],
+      [
+        0.07216363713198636,
+        -0.86758191387804,
+        -0.8825968775154849,
+        1.0874513990968975,
+        -2.371801521581035
+      ]
+    ],
+    "tail_gripper_rad": [
+      0.42110979849886554,
+      0.21040860376238574
+    ],
+    "tail_end_fraction": 0.95,
+    "tail_jaw_margin_rad": 0.025,
+    "success": "red bottom >= 0.05 m and simultaneous contact with both right jaws",
+    "seed_start": 0,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "successes": 20,
+  "n": 20,
+  "failure_counts": {},
+  "failure_classification": "Failed episodes: simultaneous bilateral contact at the end but bottom below 0.05 m = insufficient_height; otherwise bilateral contact observed then lost = slip; otherwise no bilateral contact and any planned waypoint IK position error > 0.02 m = unreachable; otherwise missed_grasp. These are observable diagnostic categories; inspect traces before causal claims.",
+  "episodes": [
+    {
+      "seed": 0,
+      "steps": 242,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.4976267894757178,
+        0.21915141964435864,
+        0.015
+      ],
+      "final_bottom_m": 0.05431303785561359,
+      "max_bottom_m": 0.05431303785561359,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 77,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00018249258504196897,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          1.119763476227544e-05,
+          0.00018349505855091075,
+          0.00018349505855091075
+        ],
+        "ik_angle_errors": [
+          9.62128528558204e-06,
+          1.3998858720733783e-05,
+          1.3998858720733783e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009446831768413616,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.002413499399157965,
+          -0.19531196516849034,
+          0.7176801298598289,
+          1.0447268283262539,
+          -1.5263129095221284,
+          0.37253668636962
+        ],
+        "tail_targets_rad": [
+          [
+            -0.04949921655167432,
+            0.2900435202282927,
+            0.7623738107985842,
+            0.8503794189994496,
+            -1.1141643402291401,
+            0.42110979849886554
+          ],
+          [
+            0.06378767001860325,
+            -0.9952470090827892,
+            -0.11855221973294394,
+            1.6176759709499726,
+            -2.6623657170114567,
+            0.19594366349920975
+          ]
+        ]
+      },
+      "frame": "expert-development-seed0-success.png",
+      "side_frame": "expert-development-seed0-success-side.png",
+      "trajectory": {
+        "path": "expert-development-seed0.npz",
+        "sha256": "a7869b3063ab260e157c737f5b405b1a1d760d367587340fb841f6bf10d69d64"
+      }
+    },
+    {
+      "seed": 1,
+      "steps": 240,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.480607740959235,
+        0.3103621353076753,
+        0.015
+      ],
+      "final_bottom_m": 0.052380533924767006,
+      "max_bottom_m": 0.052380533924767006,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 75,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00020444437332614487,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.021458183710998894,
+          0.00010217189941634673,
+          0.00010217189941634673
+        ],
+        "ik_angle_errors": [
+          0.25751984211848106,
+          0.0003251364679312948,
+          0.0003251364679312948
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.030562794314615588,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.06933425513318976,
+          0.5713042105522992,
+          -0.3373946827817156,
+          1.333138901434676,
+          -1.593628054785056,
+          0.37230775592772697
+        ],
+        "tail_targets_rad": [
+          [
+            -0.11641997228570612,
+            1.0566596959490822,
+            -0.2927010018429602,
+            1.1387914921078717,
+            -1.1814794854920678,
+            0.42110979849886554
+          ],
+          [
+            -0.0031330857154285435,
+            -0.22863083336199952,
+            -1.1736270323744884,
+            1.6320965746053937,
+            -2.6657314742746037,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 2,
+      "steps": 242,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.44657925025790707,
+        0.2229978132174925,
+        0.015
+      ],
+      "final_bottom_m": 0.055092423938236275,
+      "max_bottom_m": 0.055092423938236275,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 77,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00018711384094812798,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          8.518556949679391e-06,
+          0.00012535018136765504,
+          0.00012535018136765504
+        ],
+        "ik_angle_errors": [
+          1.6637964566966698e-05,
+          2.0746279936123982e-05,
+          2.0746279936123982e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009445135164049564,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.3118674995318756,
+          -0.09676835736277228,
+          0.6102101692979087,
+          1.0548475718947052,
+          -1.8358408978335068,
+          0.3726013159359244
+        ],
+        "tail_targets_rad": [
+          [
+            -0.35895321668439195,
+            0.38858712803401074,
+            0.6549038502366641,
+            0.860500162567901,
+            -1.4236923285405187,
+            0.42110979849886554
+          ],
+          [
+            -0.24566633011411437,
+            -0.8967034012770712,
+            -0.2260221802948641,
+            1.618182008128395,
+            -2.6778421164270263,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 3,
+      "steps": 242,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.42264828673153293,
+        0.21473260788387735,
+        0.015
+      ],
+      "final_bottom_m": 0.05526219744680464,
+      "max_bottom_m": 0.05526219744680464,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 77,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00018361830331352545,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.0005699555978175414,
+          0.00012908351009473405,
+          0.00012908351009473405
+        ],
+        "ik_angle_errors": [
+          0.0005021793810949469,
+          2.2112252241599953e-05,
+          2.2112252241599953e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009444944075424622,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.46236423500059526,
+          -0.08537492483979517,
+          0.5974502953281275,
+          1.0568245715017968,
+          -1.9862530329792767,
+          0.3726379826119696
+        ],
+        "tail_targets_rad": [
+          [
+            -0.5094499521531116,
+            0.39998056055698783,
+            0.6421439762668829,
+            0.8624771621749925,
+            -1.5741044636862886,
+            0.42110979849886554
+          ],
+          [
+            -0.39616306558283404,
+            -0.8853099687540938,
+            -0.23878205426464527,
+            1.6182808581087498,
+            -2.6853627231843147,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 4,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5392556303578421,
+        0.25151789207712444,
+        0.015
+      ],
+      "final_bottom_m": 0.0539273317718553,
+      "max_bottom_m": 0.0539273317718553,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00019126318974917633,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          1.5349395341974332e-05,
+          7.318573735545705e-05,
+          7.318573735545705e-05
+        ],
+        "ik_angle_errors": [
+          2.186945672063095e-05,
+          3.498669769213194e-05,
+          3.498669769213194e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009442070881827095,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.21654837196130977,
+          0.09981563475766256,
+          0.36634739073505407,
+          1.0999983015783168,
+          -1.3074366546815037,
+          0.37236668012130064
+        ],
+        "tail_targets_rad": [
+          [
+            0.1694626548087934,
+            0.5851711201544456,
+            0.41104107167380943,
+            0.9056508922515125,
+            -0.8952880853885156,
+            0.42110979849886554
+          ],
+          [
+            0.282749541379071,
+            -0.7001194091566363,
+            -0.46988495885771875,
+            1.6204395446125757,
+            -2.6514219042694256,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 5,
+      "steps": 240,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5204803976293717,
+        0.29126406582469017,
+        0.015
+      ],
+      "final_bottom_m": 0.050231719001343524,
+      "max_bottom_m": 0.050231719001343524,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 75,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00020143054852852854,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.013874897991720841,
+          7.542658102906536e-05,
+          7.542658102906536e-05
+        ],
+        "ik_angle_errors": [
+          0.12317629146982399,
+          0.00022006257530085888,
+          0.00022006257530085888
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.01583098842670622,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.0992658493363089,
+          0.39589968002972337,
+          -0.058547534012071197,
+          1.2291804891265257,
+          -1.4249082662874046,
+          0.3723083981594085
+        ],
+        "tail_targets_rad": [
+          [
+            0.05218013218379254,
+            0.8812551654265064,
+            -0.01385385307331586,
+            1.0348330797997214,
+            -1.0127596969944164,
+            0.42110979849886554
+          ],
+          [
+            0.1654670187540701,
+            -0.4040353638845755,
+            -0.8947798836048441,
+            1.6268986539899861,
+            -2.657295484849721,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 6,
+      "steps": 242,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.4841903518001843,
+        0.22899829655498735,
+        0.015
+      ],
+      "final_bottom_m": 0.05529907007016981,
+      "max_bottom_m": 0.05529907007016981,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 77,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00018745584919833608,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          9.765870846302245e-06,
+          0.00013145475207016697,
+          0.00013145475207016697
+        ],
+        "ik_angle_errors": [
+          9.671880231700152e-06,
+          1.780986157727986e-05,
+          1.780986157727986e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009445346488903559,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.0831201803418701,
+          -0.10930809959592427,
+          0.6239726247686906,
+          1.052696995822683,
+          -1.6071071990790713,
+          0.3725350070534301
+        ],
+        "tail_targets_rad": [
+          [
+            -0.13020589749438646,
+            0.3760473858008587,
+            0.668666305707446,
+            0.8583495864958788,
+            -1.194958629786083,
+            0.42110979849886554
+          ],
+          [
+            -0.016919010924108885,
+            -0.909243143510223,
+            -0.21225972482408217,
+            1.618074479324794,
+            -2.666405431489304,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 7,
+      "steps": 240,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.49601298345823475,
+        0.3032266493299231,
+        0.015
+      ],
+      "final_bottom_m": 0.05129191427214924,
+      "max_bottom_m": 0.05129191427214924,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 75,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.0002021291883068674,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.019165586240852954,
+          0.00010975714857120701,
+          0.00010975714857120701
+        ],
+        "ik_angle_errors": [
+          0.19698377080305132,
+          0.00030083059976706005,
+          0.00030083059976706005
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0242901623754489,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.007328928036617482,
+          0.49460282451395443,
+          -0.2132880646450014,
+          1.2855469606300014,
+          -1.5315822247888393,
+          0.37230929629906634
+        ],
+        "tail_targets_rad": [
+          [
+            -0.054414645189133845,
+            0.9799583099107374,
+            -0.16859438370624608,
+            1.0911995513031971,
+            -1.1194336554958513,
+            0.42110979849886554
+          ],
+          [
+            0.05887224138114373,
+            -0.3053322194003443,
+            -1.0495204142377743,
+            1.6297169775651599,
+            -2.6626291827747925,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 8,
+      "steps": 240,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.4554682296183563,
+        0.31529509700728203,
+        0.015
+      ],
+      "final_bottom_m": 0.053382611769569384,
+      "max_bottom_m": 0.053382611769569384,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 75,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00020645011026566994,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.023838915814040115,
+          7.476872040240566e-05,
+          7.476872040240566e-05
+        ],
+        "ik_angle_errors": [
+          0.31605031112047766,
+          0.0003179032569251504,
+          0.0003179032569251504
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.037804998842903934,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.16631360726083705,
+          0.6584120157209681,
+          -0.4819755217722517,
+          1.3909164348992389,
+          -1.690623798208245,
+          0.3723115559679338
+        ],
+        "tail_targets_rad": [
+          [
+            -0.2133993244133534,
+            1.143767501117751,
+            -0.4372818408334964,
+            1.1965690255724346,
+            -1.2784752289152568,
+            0.42110979849886554
+          ],
+          [
+            -0.10011243784307583,
+            -0.14152302819333062,
+            -1.3182078713650245,
+            1.6349854512786217,
+            -2.670581261445763,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 9,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5293538917399315,
+        0.22143350601773243,
+        0.015
+      ],
+      "final_bottom_m": 0.05035234593046554,
+      "max_bottom_m": 0.05035234593046554,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.0001829569920323269,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.00021311932911542372,
+          0.0001528500080236073,
+          0.0001528500080236073
+        ],
+        "ik_angle_errors": [
+          4.685338208409147e-05,
+          1.3721640013574064e-05,
+          1.3721640013574064e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009446060424034514,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.19610745375326447,
+          -0.150957273933457,
+          0.6697484453046385,
+          1.0475196243577147,
+          -1.3277239089578667,
+          0.3724559483376903
+        ],
+        "tail_targets_rad": [
+          [
+            0.1490217366007481,
+            0.33439821146332604,
+            0.7144421262433939,
+            0.8531722150309105,
+            -0.9155753396648786,
+            0.42110979849886554
+          ],
+          [
+            0.26230862317102566,
+            -0.9508923178477556,
+            -0.1664839042881343,
+            1.6178156107515456,
+            -2.652436266983244,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 10,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5410162325095407,
+        0.2108293625506057,
+        0.015
+      ],
+      "final_bottom_m": 0.05049023696944007,
+      "max_bottom_m": 0.05049023696944007,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00017809485581759385,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.00035131542764217573,
+          0.0001926793893051538,
+          0.0001926793893051538
+        ],
+        "ik_angle_errors": [
+          2.5609288755486795e-05,
+          1.2318269879360126e-05,
+          1.2318269879360126e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009447153597257934,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.2840971076878885,
+          -0.21393707865793746,
+          0.7364983408025212,
+          1.043471521446898,
+          -1.2396272287692496,
+          0.37244621533016814
+        ],
+        "tail_targets_rad": [
+          [
+            0.23701139053537212,
+            0.27141840673884554,
+            0.7811920217412766,
+            0.8491241121200936,
+            -0.8274786594762614,
+            0.42110979849886554
+          ],
+          [
+            0.3502982771056497,
+            -1.013872122572236,
+            -0.09973400879025163,
+            1.6176132056060046,
+            -2.6480314329738133,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 11,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.42848554757661117,
+        0.2499032335669754,
+        0.015
+      ],
+      "final_bottom_m": 0.05307466020478554,
+      "max_bottom_m": 0.05307466020478554,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00018971457292822882,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.0006107179117570428,
+          7.652366569779085e-05,
+          7.652366569779085e-05
+        ],
+        "ik_angle_errors": [
+          0.0007610577581753587,
+          4.1330102516723794e-05,
+          4.1330102516723794e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009441383292361765,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.3565373801601991,
+          0.15120219708256458,
+          0.2984591870240128,
+          1.1185919195245266,
+          -1.8806412517549709,
+          0.37252143328208137
+        ],
+        "tail_targets_rad": [
+          [
+            -0.40362309731271545,
+            0.6365576824793476,
+            0.3431528679627681,
+            0.9242445101977224,
+            -1.4684926824619828,
+            0.42110979849886554
+          ],
+          [
+            -0.2903362107424379,
+            -0.6487328468317343,
+            -0.5377731625687601,
+            1.6213692255098862,
+            -2.680082134123099,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 12,
+      "steps": 240,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.4451121263027487,
+        0.3098648943431629,
+        0.015
+      ],
+      "final_bottom_m": 0.052936292326574055,
+      "max_bottom_m": 0.052936292326574055,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 75,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00020650702098550883,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.02245387128534639,
+          6.964168423968747e-05,
+          6.964168423968747e-05
+        ],
+        "ik_angle_errors": [
+          0.2925991648959464,
+          0.00028984749320151026,
+          0.00028984749320151026
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.03486592925674348,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.2104801934936648,
+          0.6197620040218077,
+          -0.4172332618948522,
+          1.3649677799363171,
+          -1.7347851411677515,
+          0.37233138231351104
+        ],
+        "tail_targets_rad": [
+          [
+            -0.2575659106461812,
+            1.1051174894185907,
+            -0.37253958095609685,
+            1.1706203706095129,
+            -1.3226365718747632,
+            0.42110979849886554
+          ],
+          [
+            -0.1442790240759036,
+            -0.180173039892491,
+            -1.253465611487625,
+            1.6336880185304756,
+            -2.6727893285937383,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 13,
+      "steps": 240,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5286124718342557,
+        0.2976105370008959,
+        0.015
+      ],
+      "final_bottom_m": 0.05106159515093342,
+      "max_bottom_m": 0.05106159515093342,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 75,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00020211769771226294,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.017714881572602592,
+          0.00010159814294960135,
+          0.00010159814294960135
+        ],
+        "ik_angle_errors": [
+          0.16602379696543598,
+          0.00027713781087815157,
+          0.00027713781087815157
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.020902760494705422,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.1309530981211188,
+          0.4605600981963097,
+          -0.1594121322623539,
+          1.2652914592156337,
+          -1.3932157780604304,
+          0.3722827533911607
+        ],
+        "tail_targets_rad": [
+          [
+            0.08386738096860244,
+            0.9459155835930928,
+            -0.11471845132359856,
+            1.0709440498888294,
+            -0.9810672087674422,
+            0.42110979849886554
+          ],
+          [
+            0.19715426753888,
+            -0.3393749457179891,
+            -0.9956444818551267,
+            1.6287042024944416,
+            -2.655710860438372,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 14,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5240137313689192,
+        0.23136685335579038,
+        0.015
+      ],
+      "final_bottom_m": 0.050987090208425005,
+      "max_bottom_m": 0.050987090208425005,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00018692851575348107,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.00015259230992236596,
+          0.00011551581383947954,
+          0.00011551581383947954
+        ],
+        "ik_angle_errors": [
+          5.931871129454817e-05,
+          1.8567028365848075e-05,
+          1.8567028365848075e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009444832171905474,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.15400426105216253,
+          -0.0789414762344638,
+          0.588632605220259,
+          1.0567253279018374,
+          -1.3699115260632628,
+          0.37244763441866585
+        ],
+        "tail_targets_rad": [
+          [
+            0.10691854389964617,
+            0.40641400916231923,
+            0.6333262861590143,
+            0.8623779185750331,
+            -0.9577629567702747,
+            0.42110979849886554
+          ],
+          [
+            0.22020543046992375,
+            -0.8788765201487627,
+            -0.24759974437251386,
+            1.6182758959287518,
+            -2.6545456478385137,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 15,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5052130980432608,
+        0.2923194929190317,
+        0.015
+      ],
+      "final_bottom_m": 0.057889311555149495,
+      "max_bottom_m": 0.057889311555149495,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00019926544841186014,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.013845239595072976,
+          7.503674546043643e-05,
+          7.503674546043643e-05
+        ],
+        "ik_angle_errors": [
+          0.12646457069631942,
+          0.00022189918160542434,
+          0.00022189918160542434
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.01587693889813072,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.03239853463316653,
+          0.3965054755787665,
+          -0.05938001591967341,
+          1.2296108422485943,
+          -1.4918165074962173,
+          0.3723262499316078
+        ],
+        "tail_targets_rad": [
+          [
+            -0.014687182519349827,
+            0.8818609609755494,
+            -0.014686334980918071,
+            1.03526343292179,
+            -1.079667938203229,
+            0.42110979849886554
+          ],
+          [
+            0.09859970405092777,
+            -0.40342956833553223,
+            -0.8956123655124463,
+            1.6269201716460895,
+            -2.6606408969101616,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 16,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.4881006900875937,
+        0.24071971549568488,
+        0.015
+      ],
+      "final_bottom_m": 0.05061726866031707,
+      "max_bottom_m": 0.05061726866031707,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00018993974106871326,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          3.201869373600344e-06,
+          9.446472059596141e-05,
+          9.446472059596141e-05
+        ],
+        "ik_angle_errors": [
+          6.504593376246639e-06,
+          2.5410285876433395e-05,
+          2.5410285876433395e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.0009443834462653795,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.05547939442466687,
+          -0.017912877575693275,
+          0.5164357018857381,
+          1.0686554175510368,
+          -1.5795347818043406,
+          0.3724932469773867
+        ],
+        "tail_targets_rad": [
+          [
+            -0.10256511157718323,
+            0.46744260782108976,
+            0.5611293828244934,
+            0.8743080082242325,
+            -1.1673862125113526,
+            0.42110979849886554
+          ],
+          [
+            0.010721774993094346,
+            -0.8178479214899921,
+            -0.31979664770703475,
+            1.6188724004112118,
+            -2.6650268106255677,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 17,
+      "steps": 242,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.5259301718205146,
+        0.20457039421666035,
+        0.015
+      ],
+      "final_bottom_m": 0.05461413333593511,
+      "max_bottom_m": 0.05461413333593511,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 77,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.0001786045549743563,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          5.839822059082392e-06,
+          0.00026190489541383225,
+          0.00026190489541383225
+        ],
+        "ik_angle_errors": [
+          9.256495884189132e-06,
+          1.4281983028084196e-05,
+          1.4281983028084196e-05
+        ],
+        "ik_converged": [
+          true,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.000944858166843163,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          0.19529088636880387,
+          -0.2975752155028004,
+          0.8195550477986137,
+          1.0444099824981423,
+          -1.3284337045073864,
+          0.372499496888753
+        ],
+        "tail_targets_rad": [
+          [
+            0.1482051692162875,
+            0.1877802698939826,
+            0.864248728737369,
+            0.850062573171338,
+            -0.9162851352143982,
+            0.42110979849886554
+          ],
+          [
+            0.2614920557865651,
+            -1.0975102594170993,
+            -0.01667730179415916,
+            1.6176601286585668,
+            -2.65247175676072,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 18,
+      "steps": 241,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.46530558461358995,
+        0.27913356702462094,
+        0.015
+      ],
+      "final_bottom_m": 0.05574434460718497,
+      "max_bottom_m": 0.05574434460718497,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 76,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00019633122083342268,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.00901551604813844,
+          6.671722263342482e-05,
+          6.671722263342482e-05
+        ],
+        "ik_angle_errors": [
+          0.06277728758071774,
+          0.00011031417120096966,
+          0.00011031417120096966
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.009134462959550943,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.1497198897212632,
+          0.30486375727673115,
+          0.07932164793965739,
+          1.183186200200895,
+          -1.6739534370803912,
+          0.37240658809880395
+        ],
+        "tail_targets_rad": [
+          [
+            -0.19680560687377957,
+            0.7902192426735142,
+            0.12401532887841273,
+            0.9888387908740908,
+            -1.261804867787403,
+            0.42110979849886554
+          ],
+          [
+            -0.08351872030350199,
+            -0.4950712866375677,
+            -0.7569107016531155,
+            1.6245989395437046,
+            -2.66974774338937,
+            0.19594366349920975
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 19,
+      "steps": 240,
+      "success": true,
+      "termination": "success",
+      "initial_red_xyz_m": [
+        0.4681715162191795,
+        0.3070664922054383,
+        0.015
+      ],
+      "final_bottom_m": 0.05219675613996324,
+      "max_bottom_m": 0.05219675613996324,
+      "final_contacts": [
+        true,
+        true
+      ],
+      "bilateral_contact_steps": 75,
+      "first_bilateral_step": 166,
+      "lost_contact_after_bilateral": false,
+      "min_grasp_point_distance_m": 0.00020468503741158153,
+      "failure": null,
+      "diagnostics": {
+        "phase": "retract_lift",
+        "ik_position_errors": [
+          0.020582909186311248,
+          9.833400425616009e-05,
+          9.833400425616009e-05
+        ],
+        "ik_angle_errors": [
+          0.2426970281626603,
+          0.00030948458696540353,
+          0.00030948458696540353
+        ],
+        "ik_converged": [
+          false,
+          true,
+          true
+        ],
+        "max_path_ik_position_error_m": 0.027956483658007365,
+        "lift_started_with_contacts": true,
+        "tail_start_rad": [
+          -0.12088104215527981,
+          0.5500075536478528,
+          -0.30251654542328593,
+          1.31972167868076,
+          -1.6451824348649389,
+          0.37232633783315416
+        ],
+        "tail_targets_rad": [
+          [
+            -0.16796675930779617,
+            1.0353630390446358,
+            -0.2578228644845306,
+            1.1253742693539557,
+            -1.2330338655719508,
+            0.42110979849886554
+          ],
+          [
+            -0.05467987273751859,
+            -0.2499274902664459,
+            -1.1387488950160587,
+            1.631425713467698,
+            -2.6683091932785974,
+            0.19594366349920975
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "before_code_commit": "ab85abddd9b77b316aaac07b40495c31caa64a47",
+  "before_expert_sha256": "1240e6bbf8091265d4fc47615253e9656d11ee15e5cd06137fd8a2c91db958a6",
+  "after_expert_sha256": "88541f5e9850d8bd8b4c66ae4751f5c6a7ff4c8523689a1acd0b968657875edb",
+  "method": "Both independent controllers compute against the same physical state; each action is bitwise equal, then the shared Bench advances once.",
+  "successes": 20,
+  "n": 20,
+  "episodes": [
+    {
+      "seed": 0,
+      "steps": 242,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 1,
+      "steps": 240,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 2,
+      "steps": 242,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 3,
+      "steps": 242,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 4,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 5,
+      "steps": 240,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 6,
+      "steps": 242,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 7,
+      "steps": 240,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 8,
+      "steps": 240,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 9,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 10,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 11,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 12,
+      "steps": 240,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 13,
+      "steps": 240,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 14,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 15,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 16,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 17,
+      "steps": 242,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 18,
+      "steps": 241,
+      "max_action_difference": 0.0,
+      "success": true
+    },
+    {
+      "seed": 19,
+      "steps": 240,
+      "max_action_difference": 0.0,
+      "success": true
+    }
+  ]
+}

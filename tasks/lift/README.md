@@ -16,3 +16,9 @@ uv run --locked python -m project.evaluate --task lift --policy tasks.lift.exper
 **12/10–16** 在相同初态比较专家与 A 提供的视觉策略，提交仅用 RGB、指令和本体的闭环结果；再测未见初始区扰动。真机时负责 Lift 的校准确认、实际次数和视频。
 
 **共同项目** 你主笔自定义方向的综述，整理视觉模仿、双臂操作、分阶段控制，记录每篇的输入、监督、指标和对本项目的启示。独立贡献包括抓取实现、失败分析、文献综合与复现另一位同学的一组实验。
+
+## 抓取实现与复现
+
+`expert.py:act` 已实现右臂 Lift 专家；参数搜索、逐种子结果、轨迹回放、成功与失败画面、验收命令见 [实验记录](results/README.md)。运行 `uv run --locked python -m unittest tasks.lift.test_expert` 检查实际抓取成功、物理状态隔离、重置及双臂索引。
+
+C/D 可复用 `grasp.py:GraspIK`，或创建 `LiftExpert(env, side="right", cube="red")`，再将 `controller.action(env)` 返回的完整关节目标交给 `env.step`。`side` 可选左右臂，`cube` 可选当前物体；控制器以创建时刻为阶段起点，并保留另一臂的目标。Stack/Sort 的放置和协调仍由各任务控制器接续。

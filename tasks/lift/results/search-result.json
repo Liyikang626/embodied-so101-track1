@@ -1,0 +1,208 @@
+{
+  "task": "lift",
+  "method": "single-batch model-based random shooting",
+  "provenance": {
+    "created_utc": "2026-12-02T03:12:20.330958+00:00",
+    "author": "B (Codex assisted)",
+    "system": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "packages": {
+      "mujoco": "3.17.0",
+      "numpy": "2.5.5",
+      "gymnasium": "1.4.0"
+    },
+    "source_sha256": {
+      "tasks/lift/search.py": "868a022b7057cea44ccb8f720f74bd5acef5d7f05f6488b8214b64d763ef8148",
+      "tasks/lift/expert.py": "88541f5e9850d8bd8b4c66ae4751f5c6a7ff4c8523689a1acd0b968657875edb",
+      "tasks/lift/grasp.py": "03cb89bf94cf9debedfd42a553f9e5a5aa1b483ae403baec30cb442055f2b0db",
+      "project/env.py": "751ccf8f16942fc0997655d3450085a63b000719c4de90ce4a0a5af3702ba14a",
+      "project/scene.py": "cb2f40dee34b025a653105ace86f2381767d0cc7345e9e647dc369b4da14b640",
+      "project/cameras.py": "e88238c24b2b9434998203b3dc14bf943c2aa72749e7c90cf9455fcd18f6d7f4",
+      "project/joints.py": "d2372eedf40ebb9f9b147c0d89853905f692a97d85bea31c5b98df138df8aafb",
+      "assets/so101.zip": "91fd562538b6dde83dc5b6df74088e9683ce09d9055ec9f65bd5aa6dc27a1699",
+      "uv.lock": "7c44e96d75094758a9afe9ead7037acea6b7623ef5c224c50e7b586dd8a45ef4"
+    }
+  },
+  "config": {
+    "seed": 0,
+    "search_seed": 82,
+    "maximum_candidates": 64,
+    "prefix_steps": 170,
+    "mean": [
+      0.0,
+      -0.08,
+      -0.15,
+      0.15,
+      0.0,
+      0.0,
+      -0.15,
+      -0.4,
+      0.45,
+      0.0,
+      0.2,
+      0.05,
+      30.0,
+      70.0
+    ],
+    "scale": [
+      0.1,
+      0.25,
+      0.35,
+      0.55,
+      0.7,
+      0.2,
+      0.4,
+      0.5,
+      0.8,
+      1.1,
+      0.15,
+      0.15,
+      15.0,
+      15.0
+    ],
+    "parameter_low": [
+      -0.4,
+      -0.7,
+      -1.1,
+      -1.5,
+      -2.0,
+      -0.6,
+      -1.0,
+      -1.4,
+      -1.8,
+      -2.5,
+      -0.174,
+      -0.174,
+      8.0,
+      15.0
+    ],
+    "parameter_high": [
+      0.4,
+      0.7,
+      0.8,
+      1.5,
+      2.0,
+      0.6,
+      0.8,
+      1.0,
+      1.8,
+      2.5,
+      0.6,
+      0.6,
+      60.0,
+      70.0
+    ],
+    "parameter_order": "delta_pose1[5], delta_pose2[5], gripper1, gripper2, steps1, steps2"
+  },
+  "attempts": [
+    {
+      "candidate_index": 0,
+      "parameters": [
+        0.17281628659899761,
+        0.17674403312202924,
+        0.23794206131625648,
+        -0.38415535092884934,
+        -0.422727402303639,
+        -0.15186520440615303,
+        -0.832746101290374,
+        -0.6072809885839088,
+        1.1419999730001704,
+        0.20986826090117505,
+        0.16714526402718904,
+        -0.174,
+        57.64130144882658,
+        47.850208071870526
+      ],
+      "success": false,
+      "steps": 300,
+      "max_bilateral_bottom_m": 0.011268991422584747,
+      "bilateral_contact_steps": 76,
+      "score": 0.011344991422584747
+    },
+    {
+      "candidate_index": 1,
+      "parameters": [
+        0.11324578179684137,
+        -0.2842895224590069,
+        -0.09308024542669463,
+        0.2060029219467872,
+        -0.5930750321684295,
+        -0.13694697527171992,
+        -0.7818850195483502,
+        -0.9062354815677616,
+        0.35933184195543993,
+        0.032295667796805885,
+        0.30162654255047205,
+        0.2478655406197116,
+        8.0,
+        65.76044405923565
+      ],
+      "success": false,
+      "steps": 300,
+      "max_bilateral_bottom_m": 0.033267336115402724,
+      "bilateral_contact_steps": 9,
+      "score": 0.033276336115402726
+    },
+    {
+      "candidate_index": 2,
+      "parameters": [
+        -0.01921531101083603,
+        0.4651532531905049,
+        -0.2785026459176094,
+        0.3275537066077235,
+        0.6027607142612447,
+        0.01137951610510422,
+        -0.4680689848172711,
+        -0.45393201186462134,
+        0.8063019752536105,
+        -0.0910195787976449,
+        0.03814707988915189,
+        0.20434717313788464,
+        22.0120376675934,
+        70.0
+      ],
+      "success": false,
+      "steps": 300,
+      "max_bilateral_bottom_m": 0.007530223786449828,
+      "bilateral_contact_steps": 56,
+      "score": 0.007586223786449828
+    },
+    {
+      "candidate_index": 3,
+      "parameters": [
+        -0.04708571715251636,
+        0.485355485396783,
+        0.04469368093875534,
+        -0.1943474093268043,
+        0.41214856929298815,
+        0.07216363713198636,
+        -0.86758191387804,
+        -0.8825968775154849,
+        1.0874513990968975,
+        -2.371801521581035,
+        0.42110979849886554,
+        0.21040860376238574,
+        37.69322017912268,
+        70.0
+      ],
+      "success": true,
+      "steps": 241,
+      "max_bilateral_bottom_m": 0.0556994158485318,
+      "bilateral_contact_steps": 71,
+      "score": 0.055770415848531804
+    }
+  ],
+  "winning_candidate_index": 3,
+  "success": true,
+  "verification": {
+    "seed": 0,
+    "success": true,
+    "steps": 241,
+    "final_bottom_m": 0.0556994158485318,
+    "final_contacts": [
+      true,
+      true
+    ],
+    "method": "fresh Bench.reset followed only by Bench.step(actions)"
+  }
+}
