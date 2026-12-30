@@ -1,0 +1,3041 @@
+{
+ "development-0-19": [
+  {
+   "seed": 0,
+   "success": true,
+   "steps": 222,
+   "failure": "success",
+   "offset_mm": [
+    -0.43,
+    -0.84,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 22.5,
+   "dpsi_deg": 22.7,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.9
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     3.6,
+     "mis=3",
+     "d=0.087"
+    ],
+    [
+     193,
+     "above_done",
+     0.0096,
+     18.1,
+     "rz=-0.108"
+    ],
+    [
+     205,
+     "level_done",
+     12.8,
+     12
+    ],
+    [
+     206,
+     "release",
+     0.0024,
+     12.9,
+     "rel=(-3.0,-1.6)",
+     "Cz=(-0.21,0.06)"
+    ]
+   ]
+  },
+  {
+   "seed": 1,
+   "success": false,
+   "steps": 300,
+   "failure": "grip_lost_in_transport",
+   "offset_mm": [
+    23.25,
+    29.13,
+    0.0
+   ],
+   "tilt_deg": 90.0,
+   "psi_deg": 0.2,
+   "dpsi_deg": 0.3,
+   "reorient_steps": 37,
+   "lost_step": 208,
+   "lost_phase": "above",
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.8
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0315,
+     2.4,
+     "mis=0",
+     "d=0.053"
+    ]
+   ]
+  },
+  {
+   "seed": 2,
+   "success": true,
+   "steps": 252,
+   "failure": "success",
+   "offset_mm": [
+    -1.71,
+    -2.0,
+    29.79
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 159.6,
+   "dpsi_deg": 159.8,
+   "reorient_steps": 64,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     203,
+     "squeezed",
+     0.1
+    ],
+    [
+     205,
+     "prelift_done",
+     0.0318,
+     3.6,
+     "mis=1",
+     "d=0.110"
+    ],
+    [
+     220,
+     "above_done",
+     0.0092,
+     17.5,
+     "rz=-0.111"
+    ],
+    [
+     232,
+     "level_done",
+     22.2,
+     12
+    ],
+    [
+     233,
+     "release",
+     0.0031,
+     19.5,
+     "rel=(3.6,1.1)",
+     "Cz=(0.30,0.15)"
+    ]
+   ]
+  },
+  {
+   "seed": 3,
+   "success": true,
+   "steps": 217,
+   "failure": "success",
+   "offset_mm": [
+    0.59,
+    2.22,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 25.3,
+   "dpsi_deg": 25.4,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     2.5
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0316,
+     4.6,
+     "mis=-2",
+     "d=0.108"
+    ],
+    [
+     188,
+     "above_done",
+     0.0086,
+     11.5,
+     "rz=-0.105"
+    ],
+    [
+     200,
+     "level_done",
+     11.0,
+     12
+    ],
+    [
+     201,
+     "release",
+     0.0019,
+     11.1,
+     "rel=(-2.5,1.0)",
+     "Cz=(-0.18,-0.08)"
+    ]
+   ]
+  },
+  {
+   "seed": 4,
+   "success": true,
+   "steps": 220,
+   "failure": "success",
+   "offset_mm": [
+    2.83,
+    0.79,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 94.2,
+   "dpsi_deg": 94.5,
+   "reorient_steps": 38,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     177,
+     "squeezed",
+     0.1
+    ],
+    [
+     179,
+     "prelift_done",
+     0.0316,
+     2.4,
+     "mis=11",
+     "d=0.075"
+    ],
+    [
+     190,
+     "above_done",
+     0.0086,
+     22.1,
+     "rz=-0.106"
+    ],
+    [
+     202,
+     "level_done",
+     10.2,
+     12
+    ],
+    [
+     203,
+     "release",
+     0.0029,
+     10.0,
+     "rel=(3.2,-2.3)",
+     "Cz=(0.01,-0.17)"
+    ]
+   ]
+  },
+  {
+   "seed": 5,
+   "success": true,
+   "steps": 222,
+   "failure": "success",
+   "offset_mm": [
+    1.17,
+    0.69,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 60.3,
+   "dpsi_deg": 60.6,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.032,
+     2.7,
+     "mis=8",
+     "d=0.087"
+    ],
+    [
+     193,
+     "above_done",
+     0.0113,
+     10.7,
+     "rz=-0.107"
+    ],
+    [
+     205,
+     "level_done",
+     11.5,
+     12
+    ],
+    [
+     206,
+     "release",
+     0.001,
+     11.4,
+     "rel=(-1.3,-2.0)",
+     "Cz=(-0.15,-0.13)"
+    ]
+   ]
+  },
+  {
+   "seed": 6,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_offset_gt_6mm",
+   "offset_mm": [
+    -7.29,
+    5.4,
+    29.73
+   ],
+   "tilt_deg": 0.6,
+   "psi_deg": 32.2,
+   "dpsi_deg": 32.4,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.7
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0319,
+     3.2,
+     "mis=-5",
+     "d=0.073"
+    ],
+    [
+     192,
+     "above_done",
+     0.0105,
+     10.6,
+     "rz=-0.108"
+    ],
+    [
+     204,
+     "level_done",
+     11.4,
+     12
+    ],
+    [
+     205,
+     "release",
+     0.0011,
+     11.0,
+     "rel=(-3.0,-1.4)",
+     "Cz=(-0.17,-0.08)"
+    ]
+   ]
+  },
+  {
+   "seed": 7,
+   "success": true,
+   "steps": 227,
+   "failure": "success",
+   "offset_mm": [
+    -0.53,
+    2.98,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 102.5,
+   "dpsi_deg": 102.8,
+   "reorient_steps": 42,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     181,
+     "squeezed",
+     0.0
+    ],
+    [
+     183,
+     "prelift_done",
+     0.0324,
+     2.7,
+     "mis=7",
+     "d=0.111"
+    ],
+    [
+     197,
+     "above_done",
+     0.0071,
+     10.2,
+     "rz=-0.109"
+    ],
+    [
+     209,
+     "level_done",
+     15.7,
+     12
+    ],
+    [
+     210,
+     "release",
+     0.0039,
+     15.1,
+     "rel=(1.4,-2.1)",
+     "Cz=(-0.13,-0.22)"
+    ]
+   ]
+  },
+  {
+   "seed": 8,
+   "success": true,
+   "steps": 238,
+   "failure": "success",
+   "offset_mm": [
+    -0.69,
+    0.05,
+    29.89
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 132.5,
+   "dpsi_deg": 132.7,
+   "reorient_steps": 54,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     193,
+     "squeezed",
+     0.2
+    ],
+    [
+     195,
+     "prelift_done",
+     0.033,
+     3.4,
+     "mis=3",
+     "d=0.135"
+    ],
+    [
+     209,
+     "above_done",
+     0.0082,
+     10.7,
+     "rz=-0.108"
+    ],
+    [
+     221,
+     "level_done",
+     12.5,
+     12
+    ],
+    [
+     222,
+     "release",
+     0.0009,
+     12.3,
+     "rel=(2.5,-1.6)",
+     "Cz=(0.20,-0.08)"
+    ]
+   ]
+  },
+  {
+   "seed": 9,
+   "success": false,
+   "steps": 300,
+   "failure": "grip_lost_in_transport",
+   "offset_mm": [
+    12.87,
+    -5.62,
+    29.59
+   ],
+   "tilt_deg": 3.7,
+   "psi_deg": 118.7,
+   "dpsi_deg": 118.9,
+   "reorient_steps": 48,
+   "lost_step": 207,
+   "lost_phase": "above",
+   "events": [
+    [
+     187,
+     "squeezed",
+     0.2
+    ],
+    [
+     189,
+     "prelift_done",
+     0.0317,
+     1.9,
+     "mis=-12",
+     "d=0.054"
+    ]
+   ]
+  },
+  {
+   "seed": 10,
+   "success": true,
+   "steps": 218,
+   "failure": "success",
+   "offset_mm": [
+    -0.49,
+    0.43,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 9.0,
+   "dpsi_deg": 9.1,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.4
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     2.6,
+     "mis=2",
+     "d=0.059"
+    ],
+    [
+     187,
+     "above_done",
+     0.0119,
+     11.2,
+     "rz=-0.104"
+    ],
+    [
+     199,
+     "level_done",
+     10.0,
+     12
+    ],
+    [
+     200,
+     "release",
+     0.0011,
+     10.0,
+     "rel=(-3.5,0.2)",
+     "Cz=(-0.17,-0.01)"
+    ]
+   ]
+  },
+  {
+   "seed": 11,
+   "success": true,
+   "steps": 237,
+   "failure": "success",
+   "offset_mm": [
+    -0.15,
+    0.21,
+    29.89
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 135.3,
+   "dpsi_deg": 135.6,
+   "reorient_steps": 55,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     194,
+     "squeezed",
+     0.0
+    ],
+    [
+     196,
+     "prelift_done",
+     0.0317,
+     2.9,
+     "mis=4",
+     "d=0.116"
+    ],
+    [
+     208,
+     "above_done",
+     0.0079,
+     10.9,
+     "rz=-0.107"
+    ],
+    [
+     220,
+     "level_done",
+     11.5,
+     12
+    ],
+    [
+     221,
+     "release",
+     0.0006,
+     11.2,
+     "rel=(2.5,-1.5)",
+     "Cz=(0.17,-0.10)"
+    ]
+   ]
+  },
+  {
+   "seed": 12,
+   "success": true,
+   "steps": 224,
+   "failure": "success",
+   "offset_mm": [
+    0.66,
+    2.15,
+    29.86
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 84.9,
+   "dpsi_deg": 85.4,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.0
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0332,
+     2.5,
+     "mis=7",
+     "d=0.117"
+    ],
+    [
+     195,
+     "above_done",
+     0.0099,
+     14.1,
+     "rz=-0.109"
+    ],
+    [
+     207,
+     "level_done",
+     13.6,
+     12
+    ],
+    [
+     208,
+     "release",
+     0.0039,
+     12.9,
+     "rel=(2.0,-2.3)",
+     "Cz=(-0.12,-0.19)"
+    ]
+   ]
+  },
+  {
+   "seed": 13,
+   "success": true,
+   "steps": 221,
+   "failure": "success",
+   "offset_mm": [
+    0.8,
+    0.43,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 84.4,
+   "dpsi_deg": 84.7,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.2
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0322,
+     2.8,
+     "mis=9",
+     "d=0.093"
+    ],
+    [
+     193,
+     "above_done",
+     0.0085,
+     15.3,
+     "rz=-0.107"
+    ],
+    [
+     205,
+     "level_done",
+     10.6,
+     12
+    ],
+    [
+     206,
+     "release",
+     0.001,
+     10.6,
+     "rel=(1.4,-2.9)",
+     "Cz=(0.03,-0.18)"
+    ]
+   ]
+  },
+  {
+   "seed": 14,
+   "success": false,
+   "steps": 300,
+   "failure": "grip_lost_in_transport",
+   "offset_mm": [
+    -12.82,
+    -33.62,
+    0.0
+   ],
+   "tilt_deg": 90.0,
+   "psi_deg": 104.3,
+   "dpsi_deg": 104.6,
+   "reorient_steps": 42,
+   "lost_step": 196,
+   "lost_phase": "above",
+   "events": [
+    [
+     181,
+     "squeezed",
+     0.1
+    ],
+    [
+     183,
+     "prelift_done",
+     0.0316,
+     2.2,
+     "mis=-14",
+     "d=0.052"
+    ]
+   ]
+  },
+  {
+   "seed": 15,
+   "success": true,
+   "steps": 225,
+   "failure": "success",
+   "offset_mm": [
+    4.31,
+    0.05,
+    29.88
+   ],
+   "tilt_deg": 0.2,
+   "psi_deg": 65.0,
+   "dpsi_deg": 65.4,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.0
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0322,
+     3.3,
+     "mis=6",
+     "d=0.121"
+    ],
+    [
+     194,
+     "above_done",
+     0.0084,
+     16.2,
+     "rz=-0.108"
+    ],
+    [
+     206,
+     "level_done",
+     12.9,
+     12
+    ],
+    [
+     207,
+     "release",
+     0.0038,
+     12.9,
+     "rel=(1.0,-3.0)",
+     "Cz=(-0.19,-0.11)"
+    ]
+   ]
+  },
+  {
+   "seed": 16,
+   "success": true,
+   "steps": 217,
+   "failure": "success",
+   "offset_mm": [
+    -1.13,
+    0.19,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 9.7,
+   "dpsi_deg": 9.8,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.8
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0314,
+     3.9,
+     "mis=2",
+     "d=0.063"
+    ],
+    [
+     186,
+     "above_done",
+     0.0105,
+     12.3,
+     "rz=-0.104"
+    ],
+    [
+     198,
+     "level_done",
+     10.2,
+     12
+    ],
+    [
+     199,
+     "release",
+     0.0017,
+     10.3,
+     "rel=(-4.3,0.4)",
+     "Cz=(-0.18,0.03)"
+    ]
+   ]
+  },
+  {
+   "seed": 17,
+   "success": true,
+   "steps": 237,
+   "failure": "success",
+   "offset_mm": [
+    0.4,
+    0.78,
+    29.89
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 144.4,
+   "dpsi_deg": 144.6,
+   "reorient_steps": 58,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     197,
+     "squeezed",
+     0.9
+    ],
+    [
+     199,
+     "prelift_done",
+     0.0321,
+     3.0,
+     "mis=41",
+     "d=0.046"
+    ],
+    [
+     209,
+     "above_done",
+     0.0075,
+     10.0,
+     "rz=-0.106"
+    ],
+    [
+     221,
+     "level_done",
+     10.9,
+     12
+    ],
+    [
+     222,
+     "release",
+     0.001,
+     10.8,
+     "rel=(3.0,-1.3)",
+     "Cz=(0.15,-0.11)"
+    ]
+   ]
+  },
+  {
+   "seed": 18,
+   "success": true,
+   "steps": 220,
+   "failure": "success",
+   "offset_mm": [
+    1.7,
+    0.43,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 78.9,
+   "dpsi_deg": 79.3,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.3
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0317,
+     2.2,
+     "mis=8",
+     "d=0.099"
+    ],
+    [
+     192,
+     "above_done",
+     0.0067,
+     15.4,
+     "rz=-0.107"
+    ],
+    [
+     204,
+     "level_done",
+     11.3,
+     12
+    ],
+    [
+     205,
+     "release",
+     0.0015,
+     11.0,
+     "rel=(1.1,-3.0)",
+     "Cz=(-0.04,-0.19)"
+    ]
+   ]
+  },
+  {
+   "seed": 19,
+   "success": true,
+   "steps": 226,
+   "failure": "success",
+   "offset_mm": [
+    1.64,
+    2.08,
+    29.79
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 79.8,
+   "dpsi_deg": 80.3,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.2
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0325,
+     2.6,
+     "mis=6",
+     "d=0.130"
+    ],
+    [
+     196,
+     "above_done",
+     0.0078,
+     13.3,
+     "rz=-0.109"
+    ],
+    [
+     208,
+     "level_done",
+     13.5,
+     12
+    ],
+    [
+     209,
+     "release",
+     0.0041,
+     13.1,
+     "rel=(1.9,-2.4)",
+     "Cz=(-0.14,-0.18)"
+    ]
+   ]
+  }
+ ],
+ "evaluation-1000-1019": [
+  {
+   "seed": 1000,
+   "success": true,
+   "steps": 225,
+   "failure": "success",
+   "offset_mm": [
+    0.7,
+    0.63,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 82.4,
+   "dpsi_deg": 82.7,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0317,
+     2.5,
+     "mis=12",
+     "d=0.068"
+    ],
+    [
+     191,
+     "above_done",
+     0.0092,
+     13.9,
+     "rz=-0.106"
+    ],
+    [
+     203,
+     "level_done",
+     10.2,
+     12
+    ],
+    [
+     204,
+     "release",
+     0.0006,
+     10.2,
+     "rel=(0.6,-3.0)",
+     "Cz=(-0.00,-0.18)"
+    ]
+   ]
+  },
+  {
+   "seed": 1001,
+   "success": true,
+   "steps": 234,
+   "failure": "success",
+   "offset_mm": [
+    1.82,
+    1.61,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 116.9,
+   "dpsi_deg": 117.1,
+   "reorient_steps": 47,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     186,
+     "squeezed",
+     0.4
+    ],
+    [
+     188,
+     "prelift_done",
+     0.0319,
+     1.6,
+     "mis=-6",
+     "d=0.105"
+    ],
+    [
+     205,
+     "above_done",
+     0.0086,
+     14.4,
+     "rz=-0.110"
+    ],
+    [
+     217,
+     "level_done",
+     12.6,
+     12
+    ],
+    [
+     218,
+     "release",
+     0.0036,
+     12.5,
+     "rel=(3.1,-1.7)",
+     "Cz=(-0.00,-0.22)"
+    ]
+   ]
+  },
+  {
+   "seed": 1002,
+   "success": true,
+   "steps": 214,
+   "failure": "success",
+   "offset_mm": [
+    0.79,
+    1.56,
+    29.79
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 4.9,
+   "dpsi_deg": 5.0,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.8
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0314,
+     3.6,
+     "mis=-11",
+     "d=0.062"
+    ],
+    [
+     186,
+     "above_done",
+     0.0093,
+     8.9,
+     "rz=-0.104"
+    ],
+    [
+     198,
+     "level_done",
+     10.2,
+     12
+    ],
+    [
+     199,
+     "release",
+     0.0014,
+     10.1,
+     "rel=(-2.5,1.2)",
+     "Cz=(-0.17,-0.02)"
+    ]
+   ]
+  },
+  {
+   "seed": 1003,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_fell_off_green",
+   "offset_mm": [
+    -14.27,
+    52.2,
+    0.0
+   ],
+   "tilt_deg": 90.0,
+   "psi_deg": 52.1,
+   "dpsi_deg": 52.4,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.3
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     2.9,
+     "mis=-9",
+     "d=0.065"
+    ],
+    [
+     192,
+     "above_done",
+     0.0099,
+     13.4,
+     "rz=-0.108"
+    ],
+    [
+     204,
+     "level_done",
+     11.4,
+     12
+    ],
+    [
+     205,
+     "release",
+     0.0014,
+     11.3,
+     "rel=(-1.2,-2.7)",
+     "Cz=(-0.15,-0.13)"
+    ]
+   ]
+  },
+  {
+   "seed": 1004,
+   "success": true,
+   "steps": 219,
+   "failure": "success",
+   "offset_mm": [
+    0.8,
+    0.08,
+    29.79
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 60.6,
+   "dpsi_deg": 60.9,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.7
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0319,
+     3.9,
+     "mis=16",
+     "d=0.047"
+    ],
+    [
+     191,
+     "above_done",
+     0.008,
+     11.2,
+     "rz=-0.107"
+    ],
+    [
+     203,
+     "level_done",
+     11.0,
+     12
+    ],
+    [
+     204,
+     "release",
+     0.001,
+     10.8,
+     "rel=(-1.1,-2.7)",
+     "Cz=(-0.11,-0.15)"
+    ]
+   ]
+  },
+  {
+   "seed": 1005,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_offset_gt_6mm",
+   "offset_mm": [
+    10.21,
+    -7.33,
+    29.69
+   ],
+   "tilt_deg": 89.7,
+   "psi_deg": 125.2,
+   "dpsi_deg": 125.5,
+   "reorient_steps": 51,
+   "lost_step": 204,
+   "lost_phase": "above",
+   "events": [
+    [
+     190,
+     "squeezed",
+     0.1
+    ],
+    [
+     192,
+     "prelift_done",
+     0.0333,
+     3.9,
+     "mis=7",
+     "d=0.073"
+    ],
+    [
+     208,
+     "above_done",
+     0.0101,
+     52.5,
+     "rz=-0.115"
+    ],
+    [
+     220,
+     "level_done",
+     79.8,
+     12
+    ],
+    [
+     221,
+     "release",
+     0.0158,
+     78.7,
+     "rel=(12.8,-6.8)",
+     "Cz=(-0.82,-0.53)"
+    ]
+   ]
+  },
+  {
+   "seed": 1006,
+   "success": true,
+   "steps": 216,
+   "failure": "success",
+   "offset_mm": [
+    1.62,
+    -0.01,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 83.4,
+   "dpsi_deg": 83.8,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     3.2,
+     "mis=13",
+     "d=0.063"
+    ],
+    [
+     190,
+     "above_done",
+     0.0115,
+     26.1,
+     "rz=-0.106"
+    ],
+    [
+     202,
+     "level_done",
+     10.0,
+     12
+    ],
+    [
+     203,
+     "release",
+     0.0021,
+     10.0,
+     "rel=(1.7,-3.2)",
+     "Cz=(-0.04,-0.17)"
+    ]
+   ]
+  },
+  {
+   "seed": 1007,
+   "success": true,
+   "steps": 238,
+   "failure": "success",
+   "offset_mm": [
+    0.23,
+    2.96,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 132.9,
+   "dpsi_deg": 133.1,
+   "reorient_steps": 54,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     193,
+     "squeezed",
+     0.0
+    ],
+    [
+     195,
+     "prelift_done",
+     0.0325,
+     4.1,
+     "mis=3",
+     "d=0.139"
+    ],
+    [
+     209,
+     "above_done",
+     0.0084,
+     13.6,
+     "rz=-0.109"
+    ],
+    [
+     221,
+     "level_done",
+     12.7,
+     12
+    ],
+    [
+     222,
+     "release",
+     0.0043,
+     12.5,
+     "rel=(3.4,-0.1)",
+     "Cz=(0.05,-0.21)"
+    ]
+   ]
+  },
+  {
+   "seed": 1008,
+   "success": true,
+   "steps": 222,
+   "failure": "success",
+   "offset_mm": [
+    0.51,
+    4.65,
+    29.83
+   ],
+   "tilt_deg": 0.4,
+   "psi_deg": 2.1,
+   "dpsi_deg": 2.2,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0313,
+     2.8,
+     "mis=0",
+     "d=0.113"
+    ],
+    [
+     186,
+     "above_done",
+     0.0078,
+     6.8,
+     "rz=-0.104"
+    ],
+    [
+     198,
+     "level_done",
+     8.6,
+     12
+    ],
+    [
+     199,
+     "release",
+     0.0005,
+     8.8,
+     "rel=(-2.3,0.6)",
+     "Cz=(-0.15,0.01)"
+    ]
+   ]
+  },
+  {
+   "seed": 1009,
+   "success": true,
+   "steps": 217,
+   "failure": "success",
+   "offset_mm": [
+    1.63,
+    1.35,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 19.7,
+   "dpsi_deg": 19.9,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     2.6
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0315,
+     4.9,
+     "mis=-1",
+     "d=0.112"
+    ],
+    [
+     188,
+     "above_done",
+     0.0093,
+     11.3,
+     "rz=-0.105"
+    ],
+    [
+     200,
+     "level_done",
+     11.4,
+     12
+    ],
+    [
+     201,
+     "release",
+     0.0012,
+     11.6,
+     "rel=(-2.7,0.4)",
+     "Cz=(-0.19,-0.06)"
+    ]
+   ]
+  },
+  {
+   "seed": 1010,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_offset_gt_6mm",
+   "offset_mm": [
+    1.22,
+    9.13,
+    29.73
+   ],
+   "tilt_deg": 0.6,
+   "psi_deg": 27.9,
+   "dpsi_deg": 28.1,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.5
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0316,
+     3.5,
+     "mis=-2",
+     "d=0.127"
+    ],
+    [
+     191,
+     "above_done",
+     0.0088,
+     11.5,
+     "rz=-0.107"
+    ],
+    [
+     203,
+     "level_done",
+     13.1,
+     12
+    ],
+    [
+     204,
+     "release",
+     0.0084,
+     13.1,
+     "rel=(-2.4,7.1)",
+     "Cz=(-0.21,-0.09)"
+    ]
+   ]
+  },
+  {
+   "seed": 1011,
+   "success": true,
+   "steps": 227,
+   "failure": "success",
+   "offset_mm": [
+    0.54,
+    0.67,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 81.1,
+   "dpsi_deg": 81.4,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.0
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     2.8,
+     "mis=10",
+     "d=0.078"
+    ],
+    [
+     192,
+     "above_done",
+     0.0098,
+     13.5,
+     "rz=-0.106"
+    ],
+    [
+     204,
+     "level_done",
+     10.1,
+     12
+    ],
+    [
+     205,
+     "release",
+     0.0007,
+     10.1,
+     "rel=(0.4,-2.8)",
+     "Cz=(-0.03,-0.17)"
+    ]
+   ]
+  },
+  {
+   "seed": 1012,
+   "success": true,
+   "steps": 229,
+   "failure": "success",
+   "offset_mm": [
+    1.43,
+    1.53,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 112.7,
+   "dpsi_deg": 113.0,
+   "reorient_steps": 46,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     185,
+     "squeezed",
+     0.1
+    ],
+    [
+     187,
+     "prelift_done",
+     0.0321,
+     3.6,
+     "mis=6",
+     "d=0.115"
+    ],
+    [
+     201,
+     "above_done",
+     0.0071,
+     16.6,
+     "rz=-0.108"
+    ],
+    [
+     213,
+     "level_done",
+     12.9,
+     12
+    ],
+    [
+     214,
+     "release",
+     0.0016,
+     12.1,
+     "rel=(3.7,-1.3)",
+     "Cz=(0.16,-0.14)"
+    ]
+   ]
+  },
+  {
+   "seed": 1013,
+   "success": true,
+   "steps": 235,
+   "failure": "success",
+   "offset_mm": [
+    2.3,
+    2.22,
+    29.87
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 108.3,
+   "dpsi_deg": 108.5,
+   "reorient_steps": 44,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     183,
+     "squeezed",
+     0.0
+    ],
+    [
+     185,
+     "prelift_done",
+     0.0319,
+     2.0,
+     "mis=14",
+     "d=0.049"
+    ],
+    [
+     200,
+     "above_done",
+     0.0069,
+     18.8,
+     "rz=-0.110"
+    ],
+    [
+     212,
+     "level_done",
+     12.0,
+     12
+    ],
+    [
+     213,
+     "release",
+     0.004,
+     11.9,
+     "rel=(3.6,-1.7)",
+     "Cz=(-0.03,-0.20)"
+    ]
+   ]
+  },
+  {
+   "seed": 1014,
+   "success": false,
+   "steps": 300,
+   "failure": "grip_lost_in_transport",
+   "offset_mm": [
+    -18.6,
+    42.15,
+    0.0
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 40.6,
+   "dpsi_deg": 40.9,
+   "reorient_steps": 37,
+   "lost_step": 208,
+   "lost_phase": "above",
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.8
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0317,
+     3.5,
+     "mis=-6",
+     "d=0.082"
+    ]
+   ]
+  },
+  {
+   "seed": 1015,
+   "success": true,
+   "steps": 229,
+   "failure": "success",
+   "offset_mm": [
+    0.37,
+    1.66,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 118.8,
+   "dpsi_deg": 119.1,
+   "reorient_steps": 48,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     187,
+     "squeezed",
+     0.2
+    ],
+    [
+     189,
+     "prelift_done",
+     0.0317,
+     2.9,
+     "mis=6",
+     "d=0.102"
+    ],
+    [
+     201,
+     "above_done",
+     0.0114,
+     11.2,
+     "rz=-0.107"
+    ],
+    [
+     213,
+     "level_done",
+     13.4,
+     12
+    ],
+    [
+     214,
+     "release",
+     0.0027,
+     13.1,
+     "rel=(2.0,-2.3)",
+     "Cz=(-0.02,-0.23)"
+    ]
+   ]
+  },
+  {
+   "seed": 1016,
+   "success": true,
+   "steps": 215,
+   "failure": "success",
+   "offset_mm": [
+    1.2,
+    1.35,
+    29.88
+   ],
+   "tilt_deg": 0.2,
+   "psi_deg": 10.5,
+   "dpsi_deg": 10.6,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.9
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0313,
+     3.8,
+     "mis=-1",
+     "d=0.100"
+    ],
+    [
+     187,
+     "above_done",
+     0.0078,
+     10.8,
+     "rz=-0.105"
+    ],
+    [
+     199,
+     "level_done",
+     10.7,
+     12
+    ],
+    [
+     200,
+     "release",
+     0.0014,
+     10.6,
+     "rel=(-2.2,0.7)",
+     "Cz=(-0.18,-0.03)"
+    ]
+   ]
+  },
+  {
+   "seed": 1017,
+   "success": true,
+   "steps": 214,
+   "failure": "success",
+   "offset_mm": [
+    -0.08,
+    0.58,
+    29.89
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 24.9,
+   "dpsi_deg": 25.1,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.6
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     2.5,
+     "mis=2",
+     "d=0.127"
+    ],
+    [
+     188,
+     "above_done",
+     0.0083,
+     10.6,
+     "rz=-0.105"
+    ],
+    [
+     200,
+     "level_done",
+     10.7,
+     12
+    ],
+    [
+     201,
+     "release",
+     0.0004,
+     10.5,
+     "rel=(-2.9,-0.1)",
+     "Cz=(-0.18,-0.03)"
+    ]
+   ]
+  },
+  {
+   "seed": 1018,
+   "success": true,
+   "steps": 229,
+   "failure": "success",
+   "offset_mm": [
+    0.22,
+    0.69,
+    29.89
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 51.6,
+   "dpsi_deg": 51.9,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.4
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     3.1,
+     "mis=-11",
+     "d=0.058"
+    ],
+    [
+     194,
+     "above_done",
+     0.0092,
+     16.1,
+     "rz=-0.110"
+    ],
+    [
+     206,
+     "level_done",
+     13.7,
+     12
+    ],
+    [
+     207,
+     "release",
+     0.0014,
+     13.5,
+     "rel=(-2.6,-2.3)",
+     "Cz=(-0.17,-0.15)"
+    ]
+   ]
+  },
+  {
+   "seed": 1019,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_fell_off_green",
+   "offset_mm": [
+    19.54,
+    37.7,
+    -0.0
+   ],
+   "tilt_deg": 180.0,
+   "psi_deg": 59.3,
+   "dpsi_deg": 59.6,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.6
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     3.5,
+     "mis=-11",
+     "d=0.062"
+    ],
+    [
+     193,
+     "above_done",
+     0.0091,
+     16.3,
+     "rz=-0.109"
+    ],
+    [
+     205,
+     "level_done",
+     12.9,
+     12
+    ],
+    [
+     206,
+     "release",
+     0.0074,
+     12.9,
+     "rel=(-6.5,-7.7)",
+     "Cz=(-0.06,-0.21)"
+    ]
+   ]
+  }
+ ],
+ "extra-2000-2019": [
+  {
+   "seed": 2000,
+   "success": true,
+   "steps": 216,
+   "failure": "success",
+   "offset_mm": [
+    -2.68,
+    0.65,
+    29.79
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 14.9,
+   "dpsi_deg": 15.1,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0314,
+     2.9,
+     "mis=2",
+     "d=0.076"
+    ],
+    [
+     185,
+     "above_done",
+     0.0115,
+     12.7,
+     "rz=-0.104"
+    ],
+    [
+     197,
+     "level_done",
+     9.8,
+     12
+    ],
+    [
+     198,
+     "release",
+     0.0031,
+     9.7,
+     "rel=(-4.5,0.6)",
+     "Cz=(-0.16,-0.04)"
+    ]
+   ]
+  },
+  {
+   "seed": 2001,
+   "success": false,
+   "steps": 300,
+   "failure": "grip_lost_in_transport",
+   "offset_mm": [
+    6.17,
+    -11.65,
+    29.64
+   ],
+   "tilt_deg": 5.0,
+   "psi_deg": 85.8,
+   "dpsi_deg": 86.1,
+   "reorient_steps": 37,
+   "lost_step": 218,
+   "lost_phase": "above",
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.2
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0319,
+     2.4,
+     "mis=-9",
+     "d=0.090"
+    ]
+   ]
+  },
+  {
+   "seed": 2002,
+   "success": true,
+   "steps": 226,
+   "failure": "success",
+   "offset_mm": [
+    3.46,
+    0.9,
+    29.85
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 73.5,
+   "dpsi_deg": 73.9,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0328,
+     2.2,
+     "mis=6",
+     "d=0.123"
+    ],
+    [
+     196,
+     "above_done",
+     0.0065,
+     16.1,
+     "rz=-0.109"
+    ],
+    [
+     208,
+     "level_done",
+     12.7,
+     12
+    ],
+    [
+     209,
+     "release",
+     0.0046,
+     12.5,
+     "rel=(1.9,-2.8)",
+     "Cz=(-0.17,-0.13)"
+    ]
+   ]
+  },
+  {
+   "seed": 2003,
+   "success": true,
+   "steps": 224,
+   "failure": "success",
+   "offset_mm": [
+    -0.25,
+    -4.05,
+    29.84
+   ],
+   "tilt_deg": 0.4,
+   "psi_deg": 17.8,
+   "dpsi_deg": 17.9,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.3
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0316,
+     2.8,
+     "mis=24",
+     "d=0.046"
+    ],
+    [
+     194,
+     "above_done",
+     0.0099,
+     17.7,
+     "rz=-0.110"
+    ],
+    [
+     206,
+     "level_done",
+     18.1,
+     12
+    ],
+    [
+     207,
+     "release",
+     0.0047,
+     18.0,
+     "rel=(-4.9,-6.3)",
+     "Cz=(-0.27,-0.15)"
+    ]
+   ]
+  },
+  {
+   "seed": 2004,
+   "success": true,
+   "steps": 231,
+   "failure": "success",
+   "offset_mm": [
+    -1.13,
+    -1.35,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 52.7,
+   "dpsi_deg": 53.0,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.6
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0319,
+     2.1,
+     "mis=-11",
+     "d=0.059"
+    ],
+    [
+     195,
+     "above_done",
+     0.0084,
+     15.4,
+     "rz=-0.110"
+    ],
+    [
+     207,
+     "level_done",
+     12.8,
+     12
+    ],
+    [
+     208,
+     "release",
+     0.0027,
+     12.8,
+     "rel=(-2.8,-4.7)",
+     "Cz=(-0.10,-0.20)"
+    ]
+   ]
+  },
+  {
+   "seed": 2005,
+   "success": true,
+   "steps": 237,
+   "failure": "success",
+   "offset_mm": [
+    1.03,
+    -2.83,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 77.6,
+   "dpsi_deg": 77.9,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0317,
+     2.7,
+     "mis=-5",
+     "d=0.048"
+    ],
+    [
+     195,
+     "above_done",
+     0.0112,
+     18.2,
+     "rz=-0.110"
+    ],
+    [
+     207,
+     "level_done",
+     17.9,
+     12
+    ],
+    [
+     208,
+     "release",
+     0.0049,
+     17.9,
+     "rel=(1.2,-8.6)",
+     "Cz=(0.05,-0.30)"
+    ]
+   ]
+  },
+  {
+   "seed": 2006,
+   "success": true,
+   "steps": 218,
+   "failure": "success",
+   "offset_mm": [
+    -0.04,
+    -0.47,
+    29.89
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 19.0,
+   "dpsi_deg": 19.2,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.8
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0315,
+     2.6,
+     "mis=3",
+     "d=0.081"
+    ],
+    [
+     190,
+     "above_done",
+     0.0104,
+     15.8,
+     "rz=-0.107"
+    ],
+    [
+     202,
+     "level_done",
+     11.8,
+     12
+    ],
+    [
+     203,
+     "release",
+     0.0017,
+     11.5,
+     "rel=(-2.8,-1.5)",
+     "Cz=(-0.20,0.00)"
+    ]
+   ]
+  },
+  {
+   "seed": 2007,
+   "success": true,
+   "steps": 247,
+   "failure": "success",
+   "offset_mm": [
+    1.6,
+    5.46,
+    29.84
+   ],
+   "tilt_deg": 0.5,
+   "psi_deg": 161.9,
+   "dpsi_deg": 162.1,
+   "reorient_steps": 65,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     204,
+     "squeezed",
+     0.6
+    ],
+    [
+     206,
+     "prelift_done",
+     0.0317,
+     2.9,
+     "mis=8",
+     "d=0.049"
+    ],
+    [
+     218,
+     "above_done",
+     0.0063,
+     22.1,
+     "rz=-0.110"
+    ],
+    [
+     230,
+     "level_done",
+     9.1,
+     12
+    ],
+    [
+     231,
+     "release",
+     0.0062,
+     9.0,
+     "rel=(3.5,3.9)",
+     "Cz=(0.09,-0.13)"
+    ]
+   ]
+  },
+  {
+   "seed": 2008,
+   "success": true,
+   "steps": 221,
+   "failure": "success",
+   "offset_mm": [
+    0.23,
+    1.77,
+    29.86
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 85.5,
+   "dpsi_deg": 85.8,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0318,
+     2.2,
+     "mis=8",
+     "d=0.104"
+    ],
+    [
+     192,
+     "above_done",
+     0.0066,
+     12.6,
+     "rz=-0.108"
+    ],
+    [
+     204,
+     "level_done",
+     16.5,
+     12
+    ],
+    [
+     205,
+     "release",
+     0.0032,
+     14.9,
+     "rel=(0.2,-1.7)",
+     "Cz=(-0.17,-0.19)"
+    ]
+   ]
+  },
+  {
+   "seed": 2009,
+   "success": true,
+   "steps": 259,
+   "failure": "success",
+   "offset_mm": [
+    0.52,
+    -2.63,
+    29.79
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 167.3,
+   "dpsi_deg": 167.5,
+   "reorient_steps": 68,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     207,
+     "squeezed",
+     0.5
+    ],
+    [
+     209,
+     "prelift_done",
+     0.0319,
+     3.8,
+     "mis=0",
+     "d=0.139"
+    ],
+    [
+     222,
+     "above_done",
+     0.0109,
+     20.4,
+     "rz=-0.110"
+    ],
+    [
+     234,
+     "level_done",
+     24.4,
+     12
+    ],
+    [
+     235,
+     "release",
+     0.0042,
+     21.5,
+     "rel=(6.3,1.4)",
+     "Cz=(0.27,0.24)"
+    ]
+   ]
+  },
+  {
+   "seed": 2010,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_fell_off_green",
+   "offset_mm": [
+    -33.43,
+    -5.95,
+    -0.0
+   ],
+   "tilt_deg": 90.0,
+   "psi_deg": 102.6,
+   "dpsi_deg": 102.9,
+   "reorient_steps": 42,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     181,
+     "squeezed",
+     0.2
+    ],
+    [
+     183,
+     "prelift_done",
+     0.0317,
+     2.3,
+     "mis=11",
+     "d=0.066"
+    ],
+    [
+     197,
+     "above_done",
+     0.0106,
+     43.5,
+     "rz=-0.106"
+    ],
+    [
+     209,
+     "level_done",
+     41.9,
+     12
+    ],
+    [
+     210,
+     "release",
+     0.0051,
+     44.0,
+     "rel=(4.2,-1.4)",
+     "Cz=(0.68,-0.13)"
+    ]
+   ]
+  },
+  {
+   "seed": 2011,
+   "success": false,
+   "steps": 300,
+   "failure": "grip_lost_in_transport",
+   "offset_mm": [
+    -18.45,
+    -38.83,
+    -0.0
+   ],
+   "tilt_deg": 90.0,
+   "psi_deg": 94.5,
+   "dpsi_deg": 94.8,
+   "reorient_steps": 38,
+   "lost_step": 196,
+   "lost_phase": "above",
+   "events": [
+    [
+     177,
+     "squeezed",
+     0.0
+    ],
+    [
+     179,
+     "prelift_done",
+     0.0317,
+     1.8,
+     "mis=-11",
+     "d=0.072"
+    ]
+   ]
+  },
+  {
+   "seed": 2012,
+   "success": true,
+   "steps": 227,
+   "failure": "success",
+   "offset_mm": [
+    0.66,
+    0.49,
+    29.89
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 49.4,
+   "dpsi_deg": 49.6,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     1.6
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0321,
+     2.9,
+     "mis=-5",
+     "d=0.124"
+    ],
+    [
+     192,
+     "above_done",
+     0.0073,
+     10.8,
+     "rz=-0.107"
+    ],
+    [
+     204,
+     "level_done",
+     11.5,
+     12
+    ],
+    [
+     205,
+     "release",
+     0.0009,
+     11.4,
+     "rel=(-1.8,-2.3)",
+     "Cz=(-0.13,-0.15)"
+    ]
+   ]
+  },
+  {
+   "seed": 2013,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_offset_gt_6mm",
+   "offset_mm": [
+    4.0,
+    -9.5,
+    29.74
+   ],
+   "tilt_deg": 0.8,
+   "psi_deg": 96.1,
+   "dpsi_deg": 96.4,
+   "reorient_steps": 39,
+   "lost_step": 202,
+   "lost_phase": "above",
+   "events": [
+    [
+     178,
+     "squeezed",
+     0.1
+    ],
+    [
+     180,
+     "prelift_done",
+     0.0318,
+     2.6,
+     "mis=-10",
+     "d=0.076"
+    ],
+    [
+     202,
+     "above_done",
+     0.0115,
+     17.9,
+     "rz=-0.117"
+    ],
+    [
+     214,
+     "level_done",
+     10.6,
+     12
+    ],
+    [
+     215,
+     "release",
+     0.0104,
+     10.8,
+     "rel=(4.1,-12.1)",
+     "Cz=(-0.00,-0.19)"
+    ]
+   ]
+  },
+  {
+   "seed": 2014,
+   "success": true,
+   "steps": 213,
+   "failure": "success",
+   "offset_mm": [
+    -0.5,
+    0.76,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 15.6,
+   "dpsi_deg": 15.8,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.1
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0316,
+     1.8,
+     "mis=2",
+     "d=0.090"
+    ],
+    [
+     185,
+     "above_done",
+     0.0119,
+     10.9,
+     "rz=-0.103"
+    ],
+    [
+     197,
+     "level_done",
+     10.2,
+     12
+    ],
+    [
+     198,
+     "release",
+     0.0012,
+     10.2,
+     "rel=(-3.5,0.2)",
+     "Cz=(-0.17,-0.03)"
+    ]
+   ]
+  },
+  {
+   "seed": 2015,
+   "success": false,
+   "steps": 300,
+   "failure": "grip_lost_in_transport",
+   "offset_mm": [
+    -16.82,
+    -33.1,
+    -0.0
+   ],
+   "tilt_deg": 0.0,
+   "psi_deg": 69.7,
+   "dpsi_deg": 70.0,
+   "reorient_steps": 37,
+   "lost_step": 198,
+   "lost_phase": "above",
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.4
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0319,
+     2.1,
+     "mis=-8",
+     "d=0.098"
+    ]
+   ]
+  },
+  {
+   "seed": 2016,
+   "success": true,
+   "steps": 246,
+   "failure": "success",
+   "offset_mm": [
+    -1.49,
+    1.05,
+    29.84
+   ],
+   "tilt_deg": 0.2,
+   "psi_deg": 174.8,
+   "dpsi_deg": 175.0,
+   "reorient_steps": 70,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     209,
+     "squeezed",
+     1.5
+    ],
+    [
+     211,
+     "prelift_done",
+     0.0315,
+     4.0,
+     "mis=3",
+     "d=0.066"
+    ],
+    [
+     218,
+     "above_done",
+     0.0105,
+     9.0,
+     "rz=-0.104"
+    ],
+    [
+     230,
+     "level_done",
+     10.2,
+     12
+    ],
+    [
+     231,
+     "release",
+     0.0021,
+     10.2,
+     "rel=(2.2,1.9)",
+     "Cz=(0.18,-0.01)"
+    ]
+   ]
+  },
+  {
+   "seed": 2017,
+   "success": true,
+   "steps": 251,
+   "failure": "success",
+   "offset_mm": [
+    -0.05,
+    3.13,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 166.2,
+   "dpsi_deg": 166.3,
+   "reorient_steps": 67,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     206,
+     "squeezed",
+     0.8
+    ],
+    [
+     208,
+     "prelift_done",
+     0.0315,
+     3.7,
+     "mis=0",
+     "d=0.094"
+    ],
+    [
+     218,
+     "above_done",
+     0.012,
+     27.9,
+     "rz=-0.108"
+    ],
+    [
+     230,
+     "level_done",
+     13.6,
+     12
+    ],
+    [
+     231,
+     "release",
+     0.0031,
+     13.4,
+     "rel=(4.4,2.7)",
+     "Cz=(0.23,-0.03)"
+    ]
+   ]
+  },
+  {
+   "seed": 2018,
+   "success": true,
+   "steps": 233,
+   "failure": "success",
+   "offset_mm": [
+    1.58,
+    0.08,
+    29.89
+   ],
+   "tilt_deg": 0.1,
+   "psi_deg": 61.9,
+   "dpsi_deg": 62.1,
+   "reorient_steps": 37,
+   "lost_step": null,
+   "lost_phase": null,
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.7
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0321,
+     2.0,
+     "mis=-6",
+     "d=0.117"
+    ],
+    [
+     197,
+     "above_done",
+     0.0077,
+     15.9,
+     "rz=-0.110"
+    ],
+    [
+     209,
+     "level_done",
+     12.7,
+     12
+    ],
+    [
+     210,
+     "release",
+     0.0022,
+     12.5,
+     "rel=(-0.2,-3.5)",
+     "Cz=(-0.11,-0.18)"
+    ]
+   ]
+  },
+  {
+   "seed": 2019,
+   "success": false,
+   "steps": 300,
+   "failure": "released_but_offset_gt_6mm",
+   "offset_mm": [
+    -3.43,
+    -8.23,
+    29.78
+   ],
+   "tilt_deg": 0.7,
+   "psi_deg": 69.0,
+   "dpsi_deg": 69.3,
+   "reorient_steps": 37,
+   "lost_step": 209,
+   "lost_phase": "level",
+   "events": [
+    [
+     176,
+     "squeezed",
+     0.4
+    ],
+    [
+     178,
+     "prelift_done",
+     0.0317,
+     3.1,
+     "mis=-11",
+     "d=0.068"
+    ],
+    [
+     201,
+     "above_done",
+     0.0116,
+     22.3,
+     "rz=-0.116"
+    ],
+    [
+     213,
+     "level_done",
+     17.2,
+     12
+    ],
+    [
+     214,
+     "release",
+     0.0089,
+     17.2,
+     "rel=(-5.7,-11.5)",
+     "Cz=(-0.17,-0.24)"
+    ]
+   ]
+  }
+ ]
+}

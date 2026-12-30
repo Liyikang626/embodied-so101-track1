@@ -1,0 +1,108 @@
+{
+  "task": "stack",
+  "policy": "tasks.stack.expert:act",
+  "episodes": [
+    {
+      "seed": 2000,
+      "steps": 216,
+      "success": true
+    },
+    {
+      "seed": 2001,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 2002,
+      "steps": 226,
+      "success": true
+    },
+    {
+      "seed": 2003,
+      "steps": 224,
+      "success": true
+    },
+    {
+      "seed": 2004,
+      "steps": 231,
+      "success": true
+    },
+    {
+      "seed": 2005,
+      "steps": 237,
+      "success": true
+    },
+    {
+      "seed": 2006,
+      "steps": 218,
+      "success": true
+    },
+    {
+      "seed": 2007,
+      "steps": 247,
+      "success": true
+    },
+    {
+      "seed": 2008,
+      "steps": 221,
+      "success": true
+    },
+    {
+      "seed": 2009,
+      "steps": 259,
+      "success": true
+    },
+    {
+      "seed": 2010,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 2011,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 2012,
+      "steps": 227,
+      "success": true
+    },
+    {
+      "seed": 2013,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 2014,
+      "steps": 213,
+      "success": true
+    },
+    {
+      "seed": 2015,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 2016,
+      "steps": 246,
+      "success": true
+    },
+    {
+      "seed": 2017,
+      "steps": 251,
+      "success": true
+    },
+    {
+      "seed": 2018,
+      "steps": 233,
+      "success": true
+    },
+    {
+      "seed": 2019,
+      "steps": 300,
+      "success": false
+    }
+  ],
+  "successes": 14,
+  "n": 20
+}
