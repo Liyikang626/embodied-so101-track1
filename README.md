@@ -72,3 +72,18 @@ uv run --locked python -m project.baseline
 | 几何 RGB 控制，仿真成功次数 / 尝试次数 | 20/20 | 19/20 | 19/20 |
 
 离线 MAE 以课程原始关节单位衡量记录动作的拟合误差。截至中期，组内实体机器人尝试为 0 次。原始逐任务结果保留了测试 episode、采样数和回归配置。[离线结果](results) · [ridge 闭环结果](results/platform) · [基线权重](checkpoints) · [仿真接口约定](docs/interfaces.md)
+
+## 12/30 复现状态与新增实现
+
+以下结果均为 12/30 在本仓库重新实现并用 `project.evaluate` 在统一种子（seeds 1000–1019，20 回合，全部尝试计入）实测，JSON 存于各任务目录。与中期 CSV 中的旧数字不一致之处以这里为准：中期报告保留为历史记录，其中 Stack/Sort 专家与几何 RGB 控制器的实现不在仓库快照内，未能复现其旧数字。
+
+| 任务 | 全状态专家（本次实现） | 几何 RGB 可部署策略（只读 RGB + 关节状态 + prompt） | ridge（既有基线） |
+|---|---:|---:|---:|
+| Lift | 20/20（`tasks/lift/expert.py`，任务卡原有） | **20/20**（`tasks/lift/policy.py`） | 0/20 |
+| Stack | **15/20**（`tasks/stack/expert.py`；开发 0–19 为 16/20，额外 2000–2019 为 14/20） | **2/20**（`tasks/stack/policy.py`） | 0/20 |
+| Sort | **8/20**（`tasks/sort/expert.py`，闭爪桌面推入而非抓取放置；附双臂参与证据） | **2/20**（`tasks/sort/policy.py`） | 0/20 |
+
+- 实验记录：[tasks/stack/results/README.md](tasks/stack/results/README.md) · [tasks/sort/README.md](tasks/sort/README.md) · [tasks/vision/README.md](tasks/vision/README.md)
+- 自定义方向（障碍 + 两种颜色映射指令的双臂分拣，`tasks/custom/`）：冻结种子 2000–2021 上 11 种障碍布局 × 2 指令 = 22 回合/方法，按指令 A* 重规划 `replan` **9/22（40.9%）**、正确映射直线 `aware_straight` 2/22（9.1%）、固定顺序 `fixed_order` 1/22（4.5%）。见 [tasks/custom/README.md](tasks/custom/README.md)。
+- 相关工作综述草稿：[docs/related-work.md](docs/related-work.md)。课堂展示材料：[presentation/README.md](presentation/README.md)。
+- 真机仍为 0 次尝试（本学期不做）；期末报告与完整 ZIP 尚未完成。

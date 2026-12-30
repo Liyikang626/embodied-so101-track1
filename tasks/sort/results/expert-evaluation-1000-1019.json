@@ -1,0 +1,108 @@
+{
+  "task": "sort",
+  "policy": "tasks.sort.expert:act",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 173,
+      "success": true
+    },
+    {
+      "seed": 1001,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1002,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1003,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1004,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1005,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1006,
+      "steps": 188,
+      "success": true
+    },
+    {
+      "seed": 1007,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1008,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1009,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1010,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1011,
+      "steps": 158,
+      "success": true
+    },
+    {
+      "seed": 1012,
+      "steps": 220,
+      "success": true
+    },
+    {
+      "seed": 1013,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1014,
+      "steps": 244,
+      "success": true
+    },
+    {
+      "seed": 1015,
+      "steps": 210,
+      "success": true
+    },
+    {
+      "seed": 1016,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1017,
+      "steps": 145,
+      "success": true
+    },
+    {
+      "seed": 1018,
+      "steps": 196,
+      "success": true
+    },
+    {
+      "seed": 1019,
+      "steps": 300,
+      "success": false
+    }
+  ],
+  "successes": 8,
+  "n": 20
+}
