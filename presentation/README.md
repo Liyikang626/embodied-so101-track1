@@ -2,7 +2,7 @@
 
 使用 [9 页 PowerPoint](slides.pptx) 和[中文讲稿](speaker-notes.md)。主讲约 4 分 30 秒，含两段内嵌视频，留 30 秒机动。讲稿已同步到备注。若到第 5 页时超过 2 分 30 秒，可跳过第一段，直接在第 6 页播放对照视频。
 
-[备用 PDF](slides.pdf) 在视频位置显示静态封面。放映版保留 Segoe UI，PDF 和预览使用 Liberation Sans。答疑可用 [16 页完整版](full/slides.pptx)、[完整讲稿](full/speaker-notes.md) 和[完整 PDF](full/slides.pdf)。
+[备用 PDF](slides.pdf) 在视频位置显示静态封面。9 页放映版使用白底黑字和 Arial 字体，PDF 和预览使用 Liberation Sans。答疑可用 [16 页完整版](full/slides.pptx)、[完整讲稿](full/speaker-notes.md) 和[完整 PDF](full/slides.pdf)。
 
 | 页码 | 时间 | 内容 |
 |---|---|---|
