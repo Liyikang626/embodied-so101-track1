@@ -62,6 +62,27 @@ def note_lines(folder, count):
         yield f"ppt/notesSlides/notesSlide{i}.xml", body.split("\n\n") + [source]
 
 
+def link_notes_master(parts):
+    """Keynote needs an explicit notesMasterId even when the relationship exists."""
+    rels = parseString(parts["ppt/_rels/presentation.xml.rels"])
+    master, = [rel for rel in rels.getElementsByTagName("Relationship")
+               if rel.getAttribute("Type").endswith("/notesMaster")]
+    key = "ppt/presentation.xml"
+    doc = parseString(parts[key])
+    refs = doc.getElementsByTagName("p:notesMasterId")
+    if refs:
+        if len(refs) != 1 or refs[0].getAttribute("r:id") != master.getAttribute("Id"):
+            raise ValueError("Inconsistent notes master relationship")
+        return
+    group = doc.createElement("p:notesMasterIdLst")
+    ref = doc.createElement("p:notesMasterId")
+    ref.setAttribute("r:id", master.getAttribute("Id"))
+    group.appendChild(ref)
+    slides = doc.getElementsByTagName("p:sldMasterIdLst")[0]
+    slides.parentNode.insertBefore(group, slides.nextSibling)
+    parts[key] = doc.toxml(encoding="utf-8")
+
+
 def write_zip(output, parts):
     output.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(dir=output.parent, delete=False) as tmp:
@@ -83,6 +104,7 @@ def main():
     layout = folder / "classroom-layout.zip" if args.full else LAYOUT
     with ZipFile(deck if args.save_layout else layout) as package:
         parts = {k: package.read(k) for k in package.namelist()}
+    link_notes_master(parts)
     for name, source in MEDIA.items():
         if not args.full and name in {"image2.png", "image3.png", "image6.png"}:
             continue
