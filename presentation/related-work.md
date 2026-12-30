@@ -13,14 +13,14 @@ review deliverable and all members read one group of papers.
 | End-to-end visuomotor imitation | **ACT / ALOHA** — Zhao, Kumar, Levine, Finn, RSS 2023 (arXiv:2304.13705) | 4 RGB cameras + joint positions; ~50 human tele-operation demonstrations per task; predicts action chunks with a CVAE transformer | Task success rate over trials | Task-specific demonstrations; no language grounding; transformer inference is heavy for a CPU-only bench | Same low-cost tele-operation recipe behind our LeRobot v3.0 SO-101 demonstrations (30 Hz, 40/80 episodes); action chunking is our natural next step beyond single-step ridge |
 | End-to-end visuomotor imitation | **Diffusion Policy** — Chi et al., RSS 2023 / IJRR 2024 (arXiv:2303.04137) | RGB (+ proprioception); demonstrates action sequences; conditional denoising over action horizons | Task success rate (Robomimic, Push-T, real tasks) | Iterative sampling latency; needs a reasonable number of demonstrations | Handles multimodal demonstrations where a one-step regressor averages modes; candidate replacement for ridge in our RGB closed-loop evaluation |
 | Generalist / vision-language-action | **Octo** — Octo Model Team, RSS 2024 (arXiv:2405.12213); **OpenVLA** — Kim et al., CoRL 2024 (arXiv:2406.09246) | RGB + language instructions; large-scale robot-data pretraining (Open X-Embodiment); fine-tuned per task/embodiment | Success rate after fine-tuning | Needs large data and compute; sim-to-real and embodiment gaps; opaque failure modes | Our barrier + instruction sort is a small, fully local analogue of instruction-conditioned control; we use a binary colour-to-zone instruction instead of free-form language |
-| Analytic visual servoing & pick-place | **Visual servo control I/II** — Chaumette & Hutchinson, IEEE Robotics & Automation Magazine 13(4), 2006; 14(1), 2007; **Transporter Networks** — Zeng et al., CoRL 2020 (arXiv:2010.15920) | Image features or RGB-D views → 3-D control; no learning (servoing) or demonstrations (Transporter) | Convergence / image or pose error; task success rate | Sensitive to calibration, occlusion, depth and local minima; top-down assumptions | Direct basis of our calibrated front camera and hand-written geometric RGB controller (cube segmentation → table-plane mapping → bounded joint targets), which reaches 58/60 |
-| Instruction-conditioned long-horizon manipulation | **CLIPort** — Shridhar, Manuelli, Fox, CoRL 2021 (arXiv:2109.12098); **CALVIN** — Mees et al., IEEE RA-L 2022 (arXiv:2112.03227) | RGB-D + language; demonstrations (CLIPort) or 34 h tele-operation (CALVIN); success over long instruction sequences | Task success rate; long-horizon sequence completion | Short-horizon tabletop (CLIPort); simulated benchmark (CALVIN); language diversity limited | Our custom task adopts this evaluation idea: two colour-to-zone mappings, a fixed barrier, and success over a multi-stage, dual-arm episode; task is specified but not yet evaluated |
+| Analytic visual servoing & pick-place | **Visual servo control I/II** — Chaumette & Hutchinson, IEEE Robotics & Automation Magazine 13(4), 2006; 14(1), 2007; **Transporter Networks** — Zeng et al., CoRL 2020 (arXiv:2010.15920) | Image features or RGB-D views → 3-D control; no learning (servoing) or demonstrations (Transporter) | Convergence / image or pose error; task success rate | Sensitive to calibration, occlusion, depth and local minima; top-down assumptions | Direct basis of our calibrated front camera and hand-written geometric RGB controller (cube segmentation → table-plane mapping → bounded joint targets), which completed 23/60 trials in the 30 December Mac rerun |
+| Instruction-conditioned long-horizon manipulation | **CLIPort** — Shridhar, Manuelli, Fox, CoRL 2021 (arXiv:2109.12098); **CALVIN** — Mees et al., IEEE RA-L 2022 (arXiv:2112.03227) | RGB-D + language; demonstrations (CLIPort) or 34 h tele-operation (CALVIN); success over long instruction sequences | Task success rate; long-horizon sequence completion | Short-horizon tabletop (CLIPort); simulated benchmark (CALVIN); language diversity limited | Our custom task adopts this evaluation idea: two colour-to-zone mappings, a fixed barrier, and success over a multi-stage, dual-arm episode; A* routing completed 8/22 trials in the Mac rerun |
 | Learning-from-demonstration context | **Recent Advances in Robot Learning from Demonstration** — Ravichandar, Polydoros, Chernova, Billard, Annual Review of Control, Robotics, and Autonomous Systems 3:297–330, 2020 | Survey of demonstration-based methods and supervision signals | — | — | Positions our ridge baseline as direct single-step regression, in contrast to structured or chunked policies |
 
 ## Gap this project addresses
 
 1. Most strong results rely on many task-specific demonstrations or large-scale pretraining.
-   Few comparisons place a **privileged upper bound**, an **analytic RGB controller** and a
+   Few comparisons place a **privileged expert**, an **analytic RGB controller** and a
    **learned RGB policy** on identical starts, physics and success criteria.
 2. Offline regression error is often reported without its closed-loop consequence. Our
    matched-seed evaluation shows ridge beating the hold baseline on offline MAE on all three
@@ -29,17 +29,14 @@ review deliverable and all members read one group of papers.
    and route replanning — the combination is close to CLIPort/CALVIN in spirit but small enough
    to run locally on the shared bench.
 
-## Design notes for the custom barrier + instruction sort
+## Custom task experiment
 
-- **Instructions:** at least two mappings, e.g. "red → right, green → left" and the swapped
-  mapping; train/dev split by episode and an unseen-instruction test set.
-- **Obstacle:** fixed barrier between the cube start region and the goal zones; vary barrier
-  position across layouts; check contact and collision events.
-- **Comparison:** fixed-order policy vs instruction-conditioned replanning; metrics: success
-  rate, steps used, collision rate, representative failures.
-- **Keep the base Sort intact:** the custom scene is a separate experiment configuration and
-  must not change the benchmark Sort success rate.
-- **Primary metric:** closed-loop success on frozen evaluation seeds; offline MAE secondary.
+We tested both color assignments in each of 11 layouts, including a no-wall control.
+All three controllers read simulator state and used the same 22 starts in the shared reachable area.
+The A* controller completed 8/22 trials, including 3/8 on unseen wall layouts.
+Each straight path baseline completed 1/22. All three trials that triggered online replanning
+failed, so the comparison does not isolate a benefit from replanning after contact.
+See [the 30 December rerun](reproduction/mac-564fe3e/custom.json).
 
 ## References
 

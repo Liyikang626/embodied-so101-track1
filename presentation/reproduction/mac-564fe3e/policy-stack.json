@@ -1,0 +1,115 @@
+{
+  "task": "stack",
+  "policy": "tasks.stack.policy:Policy",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1001,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1002,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1003,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1004,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1005,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1006,
+      "steps": 262,
+      "success": true
+    },
+    {
+      "seed": 1007,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1008,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1009,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1010,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1011,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1012,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1013,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1014,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1015,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1016,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1017,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1018,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1019,
+      "steps": 300,
+      "success": false
+    }
+  ],
+  "successes": 1,
+  "n": 20,
+  "policy_inference": {
+    "calls": 60,
+    "median_ms": 11.684500001138076,
+    "p95_ms": 206.8214452014217
+  },
+  "interface": "rgb_prompt_proprio",
+  "joint_profile": "course-follower-sim-2048"
+}

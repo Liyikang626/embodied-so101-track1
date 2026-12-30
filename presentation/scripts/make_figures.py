@@ -1,10 +1,11 @@
 """Build the figures and still images used in the presentation deck.
 
 Usage:
-    uv run --locked --with matplotlib python ../presentation/scripts/make_figures.py
+    uv run --locked --with matplotlib python presentation/scripts/make_figures.py
 """
 
 from pathlib import Path
+import json
 import sys
 
 import matplotlib
@@ -35,15 +36,27 @@ NAVY = "#2b4a58"
 LIGHT = "#eaf3f0"
 
 TASKS = ("Lift", "Stack", "Sort")
+RESULTS = SCRIPT.parents[1] / "reproduction" / "mac-564fe3e"
+
+
+def metrics(task):
+    return json.loads((REPO / "results" / f"{task.lower()}.json").read_text())["episode_macro_mae"]
+
+
+def successes(path):
+    rows = json.loads(path.read_text())["episodes"]
+    assert [row["seed"] for row in rows] == list(range(1000, 1020))
+    return sum(row["success"] for row in rows)
+
+
 OFFLINE = {
-    "Hold": [2.988, 2.589, 2.926],
-    "State only": [1.943, 2.002, 2.440],
-    "State + front RGB": [1.955, 1.931, 2.405],
+    label: [metrics(t)[key] for t in TASKS]
+    for label, key in [("Hold", "hold"), ("State only", "state"), ("State + front RGB", "state_rgb")]
 }
 CLOSED = {
-    "Privileged expert": [20, 18, 19],
-    "Geometric RGB control": [20, 19, 19],
-    "Ridge regression": [0, 0, 0],
+    "Privileged expert": [successes(RESULTS / f"expert-{t.lower()}.json") for t in TASKS],
+    "Geometric RGB control": [successes(RESULTS / f"policy-{t.lower()}.json") for t in TASKS],
+    "Ridge regression": [successes(REPO / "results/platform" / f"ridge-{t.lower()}.json") for t in TASKS],
 }
 
 
@@ -116,7 +129,7 @@ def make_pipeline():
     ax.axis("off")
     boxes = [
         ("Shared MuJoCo bench", "SO-101 URDF · 2 ms physics\n20 ms control · 300-step cap", "light"),
-        ("Observation", "front + wrist RGB (480×640)\njoint state (+ task prompt)", "teal"),
+        ("Observation", "front RGB (480×640)\njoint state (+ task prompt)", "teal"),
         ("Policy under test", "privileged expert · geometric\nRGB controller · ridge baseline", "teal"),
         ("Action", "bounded joint targets\ndataset units → rad → clip", "ink"),
         ("Shared evaluation", "seeds 1000–1019, same layouts\nevery attempt counted", "light"),
@@ -142,7 +155,7 @@ def make_pipeline():
                                 arrowstyle="-|>", mutation_scale=11, linewidth=1.6,
                                 color=MUTED, zorder=1)
         ax.add_patch(arrow)
-    ax.text(50, 2.9, "Deployable policies see only RGB + joint state + prompt; the privileged expert reads object poses and is an upper bound, not a deployment result.",
+    ax.text(50, 2.9, "Visual policies receive front RGB, joint state and a task prompt. Only the expert has access to object poses.",
             ha="center", va="center", fontsize=9.0, color=MUTED, style="italic")
     path = FIGURES / "fig_pipeline.png"
     fig.savefig(path, facecolor="white")
@@ -179,8 +192,9 @@ def main():
     FIGURES.mkdir(parents=True, exist_ok=True)
     make_results_figures()
     make_pipeline()
-    make_scene_stills()
-    make_crops()
+    if "--charts-only" not in sys.argv:
+        make_scene_stills()
+        make_crops()
 
 
 if __name__ == "__main__":

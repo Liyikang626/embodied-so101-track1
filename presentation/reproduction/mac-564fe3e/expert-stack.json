@@ -1,0 +1,108 @@
+{
+  "task": "stack",
+  "policy": "tasks.stack.expert:act",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 226,
+      "success": true
+    },
+    {
+      "seed": 1001,
+      "steps": 234,
+      "success": true
+    },
+    {
+      "seed": 1002,
+      "steps": 214,
+      "success": true
+    },
+    {
+      "seed": 1003,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1004,
+      "steps": 218,
+      "success": true
+    },
+    {
+      "seed": 1005,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1006,
+      "steps": 222,
+      "success": true
+    },
+    {
+      "seed": 1007,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1008,
+      "steps": 221,
+      "success": true
+    },
+    {
+      "seed": 1009,
+      "steps": 217,
+      "success": true
+    },
+    {
+      "seed": 1010,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1011,
+      "steps": 220,
+      "success": true
+    },
+    {
+      "seed": 1012,
+      "steps": 229,
+      "success": true
+    },
+    {
+      "seed": 1013,
+      "steps": 234,
+      "success": true
+    },
+    {
+      "seed": 1014,
+      "steps": 300,
+      "success": false
+    },
+    {
+      "seed": 1015,
+      "steps": 230,
+      "success": true
+    },
+    {
+      "seed": 1016,
+      "steps": 215,
+      "success": true
+    },
+    {
+      "seed": 1017,
+      "steps": 214,
+      "success": true
+    },
+    {
+      "seed": 1018,
+      "steps": 227,
+      "success": true
+    },
+    {
+      "seed": 1019,
+      "steps": 247,
+      "success": true
+    }
+  ],
+  "successes": 15,
+  "n": 20
+}

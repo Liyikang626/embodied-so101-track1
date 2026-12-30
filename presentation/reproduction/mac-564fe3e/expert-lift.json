@@ -1,0 +1,108 @@
+{
+  "task": "lift",
+  "policy": "tasks.lift.expert:act",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1001,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1002,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1003,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1004,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1005,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1006,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1007,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1008,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1009,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1010,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1011,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1012,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1013,
+      "steps": 242,
+      "success": true
+    },
+    {
+      "seed": 1014,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1015,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1016,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1017,
+      "steps": 240,
+      "success": true
+    },
+    {
+      "seed": 1018,
+      "steps": 241,
+      "success": true
+    },
+    {
+      "seed": 1019,
+      "steps": 241,
+      "success": true
+    }
+  ],
+  "successes": 20,
+  "n": 20
+}
