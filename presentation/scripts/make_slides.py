@@ -13,7 +13,6 @@ from xml.dom.minidom import parseString
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-DECK = ROOT / "slides.pptx"
 LAYOUT = ROOT / "scripts" / "classroom-layout.zip"
 RUN = ROOT / "reproduction" / "mac-564fe3e"
 MEDIA = {
@@ -48,13 +47,13 @@ def check_results():
     expected = {"replan": 8, "aware_straight": 1, "fixed_order": 1}
     if (Counter(r["method"] for r in rows if r["success"]) != expected
             or Counter(r["method"] for r in rows) != dict.fromkeys(expected, 22)):
-        raise ValueError("Custom results changed. Review slides 12, 13 and 16.")
+        raise ValueError("Custom results changed. Review both versions of the talk.")
 
 
-def note_lines():
-    sections = (ROOT / "speaker-notes.md").read_text(encoding="utf-8").split("\n## ")[1:]
-    if len(sections) != 16:
-        raise ValueError("Expected 16 sections in speaker-notes.md")
+def note_lines(folder, count):
+    sections = (folder / "speaker-notes.md").read_text(encoding="utf-8").split("\n## ")[1:]
+    if len(sections) != count:
+        raise ValueError(f"Expected {count} sections in speaker-notes.md")
     for i, section in enumerate(sections, 1):
         title, text = section.strip().split("\n", 1)
         if not title.startswith(f"{i:02}"):
@@ -75,12 +74,18 @@ def write_zip(output, parts):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--save-layout", action="store_true")
-    parser.add_argument("--out", type=Path, default=DECK)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--full", action="store_true", help="Rebuild the 16-slide reference version")
     args = parser.parse_args()
     check_results()
-    with ZipFile(DECK if args.save_layout else LAYOUT) as package:
+    folder = ROOT / "full" if args.full else ROOT
+    deck = folder / "slides.pptx"
+    layout = folder / "classroom-layout.zip" if args.full else LAYOUT
+    with ZipFile(deck if args.save_layout else layout) as package:
         parts = {k: package.read(k) for k in package.namelist()}
     for name, source in MEDIA.items():
+        if not args.full and name in {"image2.png", "image3.png", "image6.png"}:
+            continue
         key = f"ppt/media/{name}"
         data = (ROOT / source).read_bytes()
         if args.save_layout:
@@ -88,7 +93,7 @@ def main():
                 raise ValueError(f"Media changed or renumbered: {name}")
         else:
             parts[key] = data
-    for path, lines in note_lines():
+    for path, lines in note_lines(folder, 16 if args.full else 9):
         doc = parseString(parts[path])
         runs = [t for t in doc.getElementsByTagName("a:t")
                 if t.firstChild and t.firstChild.data not in ("Notes", "Sources")]
@@ -97,7 +102,7 @@ def main():
         for index, (node, line) in enumerate(zip(runs, lines)):
             node.firstChild.data = f"{{line{index}}}" if args.save_layout else line
         parts[path] = doc.toxml(encoding="utf-8")
-    write_zip(LAYOUT if args.save_layout else args.out, parts)
+    write_zip(layout if args.save_layout else (args.out or deck), parts)
 
 
 if __name__ == "__main__":

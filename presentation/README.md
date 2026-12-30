@@ -1,17 +1,16 @@
-# SO-101 课堂展示 · 2026 年 12 月 30 日
+# SO-101 五分钟课堂展示 · 2026 年 12 月 30 日
 
-使用 [PowerPoint](slides.pptx) 放映。共 16 页，英文投影片和中文演讲者备注，预计 12 分钟，另留提问时间。[逐页讲稿](speaker-notes.md) 与备注同步，末尾的引用供答疑查阅。
+使用 [9 页 PowerPoint](slides.pptx) 和[中文讲稿](speaker-notes.md)。主讲约 4 分 30 秒，含两段内嵌视频，留 30 秒机动。讲稿已同步到备注。若到第 5 页时超过 2 分 30 秒，可跳过第一段，直接在第 6 页播放对照视频。
 
-第 10 页点击播放 [Lift 专家视频](video/lift_expert_seed1000.mp4)，第 11 页点击播放 [专家与岭回归对照](video/lift_expert_vs_ridge_seed1000.mp4)。两段均已嵌入。备用 [PDF](slides.pdf) 显示静态封面，可以单独播放两个 MP4。PPT 沿用 Segoe UI，PDF 和预览使用 Liberation Sans 替代本机缺少的字体。
+[备用 PDF](slides.pdf) 在视频位置显示静态封面。放映版保留 Segoe UI，PDF 和预览使用 Liberation Sans。答疑可用 [16 页完整版](full/slides.pptx)、[完整讲稿](full/speaker-notes.md) 和[完整 PDF](full/slides.pdf)。
 
-| 页码 | 内容 |
-|---|---|
-| 1–3 | 研究问题、相关工作与实验设计 |
-| 4–7 | 仿真台、成功判据、种子和策略输入 |
-| 8–9 | 离线误差、仿真成功率和方法差异 |
-| 10–11 | 两段 Lift 仿真视频，种子 1000 |
-| 12 | 自定义任务的双臂绕障路线和三个控制器的结果 |
-| 13–16 | 失败案例、局限、改进、贡献和结论 |
+| 页码 | 时间 | 内容 |
+|---|---|---|
+| 1–3 | 0:00–1:25 | 问题、装置和任务、三种控制方法与相关工作 |
+| 4 | 1:25–2:10 | 离线误差与仿真成功率 |
+| 5–6 | 2:10–2:55 | 点击播放 [Lift 举升](video/lift_expert_seed1000.mp4) 和 [专家与岭回归对照](video/lift_expert_vs_ridge_seed1000.mp4) |
+| 7 | 2:55–3:45 | 指令、绕障路线与三种方法的结果 |
+| 8–9 | 3:45–4:30 | 团队贡献、持续夹持的局限和下一步 |
 
 ## 数字来源
 
@@ -38,7 +37,7 @@ uv run --locked --with matplotlib python presentation/scripts/make_figures.py --
 uv run --locked python presentation/scripts/make_slides.py
 ```
 
-如需在 PowerPoint 中修改版式，保留 16 页和媒体对应关系。备份后可用 `uv run --locked python presentation/scripts/make_slides.py --save-layout` 同步版式。只修改讲稿时保留各页的段落数量和引用，不需要此步骤。更新讲稿后重建幻灯片，再导出 PDF 和预览。Windows PowerPoint 可用 `powershell -File presentation/scripts/export_pdf.ps1` 导出。
+加 `--full` 可重建 full/ 中的 16 页版本。如需在 PowerPoint 中修改版式，保留所选版本的页数和媒体对应关系。备份后可用 `uv run --locked python presentation/scripts/make_slides.py --save-layout` 同步版式。只修改讲稿时保留各页的段落数量和引用，不需要此步骤。更新讲稿后重建幻灯片，再导出 PDF 和预览。Windows PowerPoint 可用 `powershell -File presentation/scripts/export_pdf.ps1` 导出。
 
 复测命令会写入 runs，不覆盖演示数据。
 
