@@ -41,8 +41,8 @@ OFFLINE = {
     "State + front RGB": [1.955, 1.931, 2.405],
 }
 CLOSED = {
-    "Privileged expert": [20, 18, 19],
-    "Geometric RGB control": [20, 19, 19],
+    "Privileged expert": [20, 15, 8],
+    "Geometric RGB control": [20, 2, 2],
     "Ridge regression": [0, 0, 0],
 }
 
@@ -175,12 +175,23 @@ def make_crops():
     print("wrote calibration crops from views.jpg")
 
 
+def copy_custom_assets():
+    """Copy the custom-task route schematic produced by tasks/custom/render.py."""
+    from shutil import copyfile
+    for name in ("custom_routes_schematic.png", "custom_scene_overhead.png"):
+        source = REPO / "tasks/custom/results" / name
+        if source.is_file():
+            copyfile(source, FIGURES / name)
+            print("copied", name, "from", source)
+
+
 def main():
     FIGURES.mkdir(parents=True, exist_ok=True)
     make_results_figures()
     make_pipeline()
     make_scene_stills()
     make_crops()
+    copy_custom_assets()
 
 
 if __name__ == "__main__":
