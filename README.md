@@ -4,6 +4,8 @@
 
 **中期提交**　下载一页英文 PDF，提交至网络学堂「Project Midterm Report」。报告按约定使用 A/B/C/D，包含选题与分工、已实现方法、初步结果和剩余工作时间表。课程截止时间为北京时间 2026 年 12 月 2 日 23:59。[中期报告 PDF](reports/midterm.pdf) · [课程要求](docs/course.md)
 
+**12/30 课堂展示**　幻灯片（内嵌仿真视频与中文讲稿）、实验图表、相关工作草稿与复现记录见 [presentation/README.md](presentation/README.md)。展示材料基于中期结果和 12/30 本机复现；真机尝试仍为 0 次。
+
 ## 从新机器开工
 
 先安装 [uv](https://docs.astral.sh/uv/getting-started/installation/)，克隆课程仓库。在仓库根目录运行以下命令。仿真和已训练的模型都随仓库提供，首次同步需要联网，日常开发无需 GPU、数据集或机械臂。

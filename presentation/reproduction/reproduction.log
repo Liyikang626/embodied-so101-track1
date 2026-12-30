@@ -1,0 +1,61 @@
+=== Reproduction log (final presentation, 2026-12-30T10:12:18+08:00) ===
+--- environment ---
+Windows-11-10.0.26300-SP0
+3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]
+numpy 2.5.5 | mujoco 3.17.0 | gymnasium 1.4.0 | opencv 4.14.0
+
+--- project.check --vision ---
+lift: RGB front, wrist, bounded action OK
+lift: deterministic reset, 50 steps, checkpoint output (1, 6)
+stack: RGB front, wrist, bounded action OK
+stack: deterministic reset, 50 steps, checkpoint output (1, 6)
+sort: RGB front, left_wrist, right_wrist, bounded action OK
+sort: deterministic reset, 50 steps, checkpoint output (1, 12)
+OK
+
+--- unittest discover -s tests ---
+....
+----------------------------------------------------------------------
+Ran 4 tests in 4.872s
+
+OK
+
+--- unittest tasks.lift.test_expert ---
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 6.666s
+
+OK
+
+--- Lift expert evaluation seeds 1000-1019 ---
+      "seed": 1019,
+      "steps": 241,
+      "success": true
+    }
+  ],
+  "successes": 20,
+  "n": 20
+}
+
+--- Ridge RGB baseline, one seed per task (seeds 1000) ---
+  "task": "lift",
+  "policy": "ridge",
+      "seed": 1000,
+      "steps": 300,
+      "success": false
+  "successes": 0,
+  "n": 1,
+  "task": "stack",
+  "policy": "ridge",
+      "seed": 1000,
+      "steps": 300,
+      "success": false
+  "successes": 0,
+  "n": 1,
+  "task": "sort",
+  "policy": "ridge",
+      "seed": 1000,
+      "steps": 300,
+      "success": false
+  "successes": 0,
+  "n": 1,

@@ -1,0 +1,20 @@
+{
+  "task": "lift",
+  "policy": "ridge",
+  "episodes": [
+    {
+      "seed": 1000,
+      "steps": 300,
+      "success": false
+    }
+  ],
+  "successes": 0,
+  "n": 1,
+  "policy_inference": {
+    "calls": 300,
+    "median_ms": 2.0805499952984974,
+    "p95_ms": 3.348310007277178
+  },
+  "interface": "rgb_prompt_proprio",
+  "joint_profile": "course-follower-sim-2048"
+}
